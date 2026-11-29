@@ -1,5 +1,7 @@
 # Budventure sponsor teklif dosyası: iskelet (TR)
 
+> Yazdırılabilir tam sürüm: `sponsor/teklif.html` (tarayıcıda aç → Yazdır → PDF olarak kaydet, A4).
+
 > Bu bir iskelettir. Köşeli parantezli alanlar ve **[VERİ]** işaretli yerler gerçek kullanıcı verisi geldikçe doldurulacak. Kullanıcı sayısı, tutunma ya da ortaklık rakamı **ölçülmeden yazılmaz**. Satış hedefi: Güz 2027 dönemi için Haziran–Temmuz 2027 görüşmeleri; Bahar 2027 pilotu ücretsiz ya da sembolik.
 
 ---

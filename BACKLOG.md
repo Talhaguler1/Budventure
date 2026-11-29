@@ -40,6 +40,8 @@
 - [x] [CLAUDE-M] Outreach paketi: outreach/taslaklar/ (C grubu 13 + ESN 9 kişiselleştirilmiş taslak, Instagram DM, takvim ve takip CSV). Hiçbiri gönderilmedi.
 - [ ] [SEN] outreach/taslaklar/takip.csv: genel adresleri teyit et; ESN maillerini 7 ve 9 Aralık, C grubunu 12–26 Ocak tarihlerinde gönder.
 
+- [x] [CLAUDE-M] Sponsor teklif dosyası tamamlandı: sponsor/teklif.html (yazdırılabilir A4, 5 sayfa; banka, GSM, yurt, dil okulu, kafe için yerleşim; Pilot/Dönem/Yıl paketleri; tüm rakamlar hedef olarak etiketli).
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
