@@ -21,9 +21,11 @@
 - [ ] [SEN] Görüşmelerde Simit'e ve seri (streak) fikrine tepkileri not al: motive ediyor mu, çocukça mı buluyorlar?
 
 - [ ] [SEN] `outreach/targets.csv`: A grubundaki ofislerin genel e-posta adreslerini kurum sayfalarından teyit et ve ilk 10 maili gönder (önce Özyeğin, Marmara, İTÜ, ODTÜ, Ege, Anadolu, Akdeniz). Gönderim kaydını repo dışında tut.
-- [ ] [CLAUDE-M] C grubu için Türk ev sahibi üniversitelerin partner listelerinden "en çok Türk partneri olan Avrupa üniversiteleri" tablosunu çıkar (`outreach/README.md` yöntemi).
+- [x] [CLAUDE-M] (ilk tur: Özyeğin + Marmara İktisat; `outreach/partner-overlap.md`, `partners-raw.csv`, C grubu güncellendi) C grubu için Türk ev sahibi üniversitelerin partner listelerinden "en çok Türk partneri olan Avrupa üniversiteleri" tablosunu çıkar (`outreach/README.md` yöntemi).
 
 - [ ] [SEN] `materyal/Budventure-Turkiye.pptx` dosyasını PowerPoint'te aç, taşan metin var mı bak; ekip isimlerini ve Türkiye'ye gelen Erasmus sayısını teyit et.
+
+- [ ] [CLAUDE-S] Partner tablosuna Boğaziçi, ODTÜ, İTÜ, Ege, Anadolu, Akdeniz listelerini ekle; Özyeğin'in "teyit et" kayıtlarını kontrol et.
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).

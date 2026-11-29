@@ -36,16 +36,16 @@ id,group,institution,city_country,why,contact_route,priority,verified,status
 35,B-ESN,Other Ankara sections (about 7 in total),Ankara,Fill from the esn.org list,https://esn.org/sections,3,to verify,todo
 36,B-ESN,Other İzmir sections (about 3 in total),İzmir,Fill from the esn.org list,https://esn.org/sections,3,to verify,todo
 37,B-ESN,ESN Uludağ,Bursa,Future city; low priority,https://esn.org/sections (search: Uludağ),4,to verify,todo
-38,C-sender,Ludwig-Maximilians-Universität München,Germany,Germany is a leading sender (unverified source),https://www.lmu.de (International Office / outgoing),3,partnership to verify,todo
-39,C-sender,Humboldt-Universität zu Berlin,Germany,Germany is a leading sender,https://www.hu-berlin.de (International Office),3,partnership to verify,todo
-40,C-sender,Uniwersytet Warszawski,Poland,Poland is a leading sender,https://www.uw.edu.pl (International Relations Office),3,partnership to verify,todo
-41,C-sender,Uniwersytet Jagielloński,Poland,Poland is a leading sender,https://www.uj.edu.pl (International Relations Office),3,partnership to verify,todo
-42,C-sender,Universiteit Utrecht,Netherlands,Netherlands is a leading sender,https://www.uu.nl (International Office),3,partnership to verify,todo
-43,C-sender,Universiteit van Amsterdam,Netherlands,Netherlands is a leading sender,https://www.uva.nl (International Office),3,partnership to verify,todo
-44,C-sender,Sorbonne Université,France,France is a leading sender,https://www.sorbonne-universite.fr (International Relations),3,partnership to verify,todo
-45,C-sender,Universidad de Granada,Spain,One of Europe's largest Erasmus senders,https://www.ugr.es (International Relations),3,partnership to verify,todo
-46,C-sender,Universidad Complutense de Madrid,Spain,Large Erasmus sender,https://www.ucm.es (International Relations),3,partnership to verify,todo
-47,C-sender,Universitat de València,Spain,Large Erasmus sender,https://www.uv.es (International Relations),4,partnership to verify,todo
-48,C-sender,Università di Bologna,Italy,Large Erasmus sender,https://www.unibo.it (International Relations),3,partnership to verify,todo
-49,C-sender,Sapienza Università di Roma,Italy,Large Erasmus sender,https://www.uniroma1.it (International Relations),4,partnership to verify,todo
-50,C-sender,KU Leuven,Belgium,Large Erasmus sender,https://www.kuleuven.be (International Office),4,partnership to verify,todo
+38,C-sender,Università di Bologna,Italy,Partner of Özyeğin and Marmara (economics),https://www.unibo.it (International Relations / outgoing),2,2 Turkish partners,todo
+39,C-sender,Free University of Bozen-Bolzano,Italy,Partner of Özyeğin and Marmara (economics),https://www.unibz.it (International Relations),2,2 Turkish partners,todo
+40,C-sender,University of Lodz,Poland,Partner of Özyeğin and Marmara (economics),https://www.uni.lodz.pl (International Relations Office),2,2 Turkish partners,todo
+41,C-sender,Universidad de Zaragoza,Spain,Partner of Özyeğin and Marmara (economics),https://www.unizar.es (Relaciones Internacionales),2,2 Turkish partners,todo
+42,C-sender,Universität Bremen,Germany,Partner of Marmara (economics); Özyeğin listing to verify,https://www.uni-bremen.de (International Office),2,1 verified + 1 to verify,todo
+43,C-sender,Universität Kassel,Germany,Partner of Marmara (economics); Özyeğin listing to verify,https://www.uni-kassel.de (International Office),3,1 verified + 1 to verify,todo
+44,C-sender,Universität Regensburg,Germany,Partner of Marmara (economics); Özyeğin listing to verify,https://www.uni-regensburg.de (International Office),3,1 verified + 1 to verify,todo
+45,C-sender,Tilburg University,Netherlands,Partner of Özyeğin,https://www.tilburguniversity.edu (International Office),2,Özyeğin partner page,todo
+46,C-sender,Maastricht University,Netherlands,Partner of Özyeğin,https://www.maastrichtuniversity.nl (International Relations),3,Özyeğin partner page,todo
+47,C-sender,Sapienza Università di Roma,Italy,Partner of Özyeğin,https://www.uniroma1.it (International Relations),3,Özyeğin partner page,todo
+48,C-sender,Politecnico di Torino,Italy,Partner of Özyeğin,https://www.polito.it (International Mobility),3,Özyeğin partner page,todo
+49,C-sender,Cracow University of Technology,Poland,Partner of Özyeğin,https://www.pk.edu.pl (International Relations),3,Özyeğin partner page,todo
+50,C-sender,Thomas More University of Applied Sciences,Belgium,Partner of Özyeğin,https://www.thomasmore.be (International Office),3,Özyeğin partner page,todo
