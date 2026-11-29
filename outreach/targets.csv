@@ -1,0 +1,51 @@
+id,group,institution,city_country,why,contact_route,priority,verified,status
+1,A-host,Özyeğin Üniversitesi,İstanbul,Talha's own university; first pilot and reference,https://www.ozyegin.edu.tr (International Office page),1,domain,todo
+2,A-host,Marmara Üniversitesi,İstanbul,Reported top receiver of Erasmus students in recent years,https://www.marmara.edu.tr (Erasmus/International Office),1,domain,todo
+3,A-host,İstanbul Teknik Üniversitesi,İstanbul,Top host in 2019-2020 per news report,https://www.itu.edu.tr (International Relations),1,domain,todo
+4,A-host,Boğaziçi Üniversitesi,İstanbul,Large incoming exchange programme,https://intl.bogazici.edu.tr,1,office page,todo
+5,A-host,Yıldız Teknik Üniversitesi,İstanbul,Very active Erasmus university,https://www.yildiz.edu.tr (Erasmus Office),2,domain,todo
+6,A-host,İstanbul Üniversitesi,İstanbul,Large incoming numbers; publishes ESN Turkey survival guide,https://www.istanbul.edu.tr (Erasmus Office),2,domain,todo
+7,A-host,Koç Üniversitesi,İstanbul,Strong incoming exchange office,https://ico.ku.edu.tr,2,office page,todo
+8,A-host,Sabancı Üniversitesi,İstanbul,Incoming students; publishes transport guidance,https://iro.sabanciuniv.edu,2,office page,todo
+9,A-host,İstanbul Bilgi Üniversitesi,İstanbul,Many Erasmus partners,https://www.bilgi.edu.tr (International Office),3,domain,todo
+10,A-host,Bahçeşehir Üniversitesi,İstanbul,Dedicated exchange site,https://exchange.bau.edu.tr,3,office page,todo
+11,A-host,Yeditepe Üniversitesi,İstanbul,Dedicated incoming Erasmus page,https://international.yeditepe.edu.tr/en/international/erasmus-incoming-students,3,office page,todo
+12,A-host,Orta Doğu Teknik Üniversitesi (ODTÜ),Ankara,Large incoming programme; ISO publishes residence permit fees,https://iso.metu.edu.tr,1,office page,todo
+13,A-host,Bilkent Üniversitesi,Ankara,International campus,https://www.bilkent.edu.tr (Exchange Programs),2,domain,todo
+14,A-host,Hacettepe Üniversitesi,Ankara,Large university with Erasmus office,https://www.hacettepe.edu.tr (International Relations),2,domain,todo
+15,A-host,Ankara Üniversitesi,Ankara,Large Erasmus participant,https://www.ankara.edu.tr (Erasmus Office),2,domain,todo
+16,A-host,Gazi Üniversitesi,Ankara,Has an ESN section,https://www.gazi.edu.tr (Erasmus Office),3,domain,todo
+17,A-host,Ege Üniversitesi,İzmir,Main İzmir host; has an ESN section,https://www.ege.edu.tr (Erasmus Office),1,domain,todo
+18,A-host,Dokuz Eylül Üniversitesi,İzmir,Large İzmir host,https://www.deu.edu.tr (Erasmus Office),2,domain,todo
+19,A-host,İzmir Ekonomi Üniversitesi,İzmir,International focus,https://www.ieu.edu.tr (International Office),3,domain,todo
+20,A-host,Anadolu Üniversitesi,Eskişehir,Main Eskişehir host; has an ESN section,https://www.anadolu.edu.tr (International Office),1,domain,todo
+21,A-host,Eskişehir Osmangazi Üniversitesi,Eskişehir,Dedicated incoming students page,https://iro.ogu.edu.tr/en/Sayfa/Index/14/incoming-students,2,office page,todo
+22,A-host,Eskişehir Teknik Üniversitesi,Eskişehir,Third Eskişehir university,https://www.eskisehir.edu.tr (International Office),3,domain,todo
+23,A-host,Akdeniz Üniversitesi,Antalya,Main Antalya host; has an ESN section,https://www.akdeniz.edu.tr (Erasmus Office),1,domain,todo
+24,B-ESN,ESN Türkiye (national),Türkiye,One agreement reaches all sections; approach after a pilot,https://activities.esn.org/organisation/esn-turkiye,2,profile page,todo
+25,B-ESN,ESN Boğaziçi,İstanbul,Section at a large host,https://esn.org/sections (search: Boğaziçi),1,to verify,todo
+26,B-ESN,ESN ITU,İstanbul,Section at a top host,https://esn.org/sections (search: ITU),1,to verify,todo
+27,B-ESN,ESN MU (Marmara),İstanbul,Section at the top receiver,https://esn.org/sections (search: MU),1,to verify,todo
+28,B-ESN,ESN METU,Ankara,Section at a large host,https://esn.org/sections (search: METU),1,to verify,todo
+29,B-ESN,ESN Bilkent,Ankara,Ankara section,https://esn.org/sections (search: Bilkent),2,to verify,todo
+30,B-ESN,ESN Gazi,Ankara,Ankara section,https://esn.org/sections (search: Gazi),3,to verify,todo
+31,B-ESN,ESN Ege University,İzmir,Main İzmir section,https://esn.org/sections (search: Ege),1,to verify,todo
+32,B-ESN,ESN Anadolu,Eskişehir,Main Eskişehir section,https://esn.org/sections (search: Anadolu),1,to verify,todo
+33,B-ESN,ESN Akdeniz,Antalya,Main Antalya section,https://esn.org/sections (search: Akdeniz),1,to verify,todo
+34,B-ESN,Other İstanbul sections (about 12 in total),İstanbul,Fill from the esn.org list,https://esn.org/sections,2,to verify,todo
+35,B-ESN,Other Ankara sections (about 7 in total),Ankara,Fill from the esn.org list,https://esn.org/sections,3,to verify,todo
+36,B-ESN,Other İzmir sections (about 3 in total),İzmir,Fill from the esn.org list,https://esn.org/sections,3,to verify,todo
+37,B-ESN,ESN Uludağ,Bursa,Future city; low priority,https://esn.org/sections (search: Uludağ),4,to verify,todo
+38,C-sender,Ludwig-Maximilians-Universität München,Germany,Germany is a leading sender (unverified source),https://www.lmu.de (International Office / outgoing),3,partnership to verify,todo
+39,C-sender,Humboldt-Universität zu Berlin,Germany,Germany is a leading sender,https://www.hu-berlin.de (International Office),3,partnership to verify,todo
+40,C-sender,Uniwersytet Warszawski,Poland,Poland is a leading sender,https://www.uw.edu.pl (International Relations Office),3,partnership to verify,todo
+41,C-sender,Uniwersytet Jagielloński,Poland,Poland is a leading sender,https://www.uj.edu.pl (International Relations Office),3,partnership to verify,todo
+42,C-sender,Universiteit Utrecht,Netherlands,Netherlands is a leading sender,https://www.uu.nl (International Office),3,partnership to verify,todo
+43,C-sender,Universiteit van Amsterdam,Netherlands,Netherlands is a leading sender,https://www.uva.nl (International Office),3,partnership to verify,todo
+44,C-sender,Sorbonne Université,France,France is a leading sender,https://www.sorbonne-universite.fr (International Relations),3,partnership to verify,todo
+45,C-sender,Universidad de Granada,Spain,One of Europe's largest Erasmus senders,https://www.ugr.es (International Relations),3,partnership to verify,todo
+46,C-sender,Universidad Complutense de Madrid,Spain,Large Erasmus sender,https://www.ucm.es (International Relations),3,partnership to verify,todo
+47,C-sender,Universitat de València,Spain,Large Erasmus sender,https://www.uv.es (International Relations),4,partnership to verify,todo
+48,C-sender,Università di Bologna,Italy,Large Erasmus sender,https://www.unibo.it (International Relations),3,partnership to verify,todo
+49,C-sender,Sapienza Università di Roma,Italy,Large Erasmus sender,https://www.uniroma1.it (International Relations),4,partnership to verify,todo
+50,C-sender,KU Leuven,Belgium,Large Erasmus sender,https://www.kuleuven.be (International Office),4,partnership to verify,todo

@@ -4,8 +4,8 @@
 - [ ] [SEN] Elindeki ek materyalleri gönder (tasarım, sunum, notlar, kullanıcı geri bildirimi). Repo zaten `projeler/budventure` klasöründe.
 - [ ] [SEN] Sitemap taslağını (ROADMAP.md sonunda) gözden geçir: eklenecek ve çıkarılacak sayfaları söyle.
 - [x] [CLAUDE-L] MVP'yi Türkiye'ye uyarla: TRY + kur, 5 şehir maliyet tablosu (kaynaklı), IMEI/ikamet/sigorta kalemleri. Testler güncellenecek.
-- [ ] [CLAUDE-M] Türkiye ile anlaşmalı Avrupa üniversitelerinin uluslararası ofis listesini çıkarma yöntemi ve ESN Türkiye şube listesi. İlk 50 hedef.
-- [ ] [CLAUDE-M] Uluslararası ofis e-posta şablonları (EN): ilk mail, takip, ESN versiyonu.
+- [x] [CLAUDE-M] Türkiye ile anlaşmalı Avrupa üniversitelerinin uluslararası ofis listesini çıkarma yöntemi ve ESN Türkiye şube listesi. İlk 50 hedef.
+- [x] [CLAUDE-M] Uluslararası ofis e-posta şablonları (EN): ilk mail, takip, ESN versiyonu.
 
 - [ ] [SEN] Özyeğin International Office'e sor: Erasmus/değişim öğrencileri GSS'ye (aylık ₺1.321,20) kayıt olabiliyor mu, yoksa özel sigorta mı isteniyor? Özel sigortanın tipik fiyatı nedir? Cevaba göre sigorta kalemini güncelleyelim.
 - [ ] [SEN] 2-3 gelen öğrenciye şehir tablosundaki "tahmin" rakamlarını sor (paylaşımlı oda, yemek, telefon paketi, eğlence; özellikle İstanbul ve Eskişehir). Liste: `dist/assets/SOURCES.md`.
@@ -19,6 +19,9 @@
 - [ ] [SEN] Lovable'da Publish et; sonra telefondan qualifilab.com/projeler/budventure/app/index.html adresini aç ve ana ekrana ekle.
 - [ ] [CLAUDE-S] Budventure dist/ değişince site reposundaki kopyayı güncelle (şimdilik elle kopyalanıyor).
 - [ ] [SEN] Görüşmelerde Simit'e ve seri (streak) fikrine tepkileri not al: motive ediyor mu, çocukça mı buluyorlar?
+
+- [ ] [SEN] `outreach/targets.csv`: A grubundaki ofislerin genel e-posta adreslerini kurum sayfalarından teyit et ve ilk 10 maili gönder (önce Özyeğin, Marmara, İTÜ, ODTÜ, Ege, Anadolu, Akdeniz). Gönderim kaydını repo dışında tut.
+- [ ] [CLAUDE-M] C grubu için Türk ev sahibi üniversitelerin partner listelerinden "en çok Türk partneri olan Avrupa üniversiteleri" tablosunu çıkar (`outreach/README.md` yöntemi).
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
