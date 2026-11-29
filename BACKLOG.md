@@ -37,6 +37,9 @@
 
 - [x] [CLAUDE-M] Demo onboarding ve erişilebilirlik: AA kontrastlı birincil butonlar, görünür odak, klavyeyle Simit, Escape ile kapanan ekleme paneli, ekran okuyucu etiketleri (adım, aria-pressed, gizli emoji), tipik tutar düğmeleri, otomatik odak; 46 test; site kopyası eşitlendi.
 
+- [x] [CLAUDE-M] Outreach paketi: outreach/taslaklar/ (C grubu 13 + ESN 9 kişiselleştirilmiş taslak, Instagram DM, takvim ve takip CSV). Hiçbiri gönderilmedi.
+- [ ] [SEN] outreach/taslaklar/takip.csv: genel adresleri teyit et; ESN maillerini 7 ve 9 Aralık, C grubunu 12–26 Ocak tarihlerinde gönder.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
