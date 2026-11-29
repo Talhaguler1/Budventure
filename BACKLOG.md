@@ -14,6 +14,10 @@
 
 - [ ] [CLAUDE-M] Sunumu Türkiye'ye gelen öğrenci hedefine göre güncelle (özet ve taşınacak/değişecek parçalar: yerel `materyal/OZET.md`).
 
+- [x] [CLAUDE-L] Dinamik demo: telefona kurulabilir web app (PWA) ve maskot Simit (İstanbul sokak kedisi) ile onboarding, günlük bütçe halkası, hızlı ekleme, 🐟 seri, geliş görevleri.
+- [ ] [SEN] Demo linki için karar: GitHub Pages'te mi yayınlansın (repo public), yoksa qualifilab.com altında mı?
+- [ ] [SEN] Görüşmelerde Simit'e ve seri (streak) fikrine tepkileri not al: motive ediyor mu, çocukça mı buluyorlar?
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [ ] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA).

@@ -2,13 +2,27 @@
 
 An English, responsive MVP for Erasmus and exchange students coming to Türkiye. It turns a euro grant into a lira budget, sets aside Türkiye-specific arrival costs and shows a safe daily allowance. A budgeting tool, not financial advice.
 
+## Mobile web app (main entry: `dist/index.html`)
+
+An installable, mobile-first web app (PWA) with **Simit**, Budventure's original mascot: an İstanbul street cat with a clipped ear tip and a green backpack (`dist/simit.js`, inline SVG with happy, curious, party, worried and sleepy moods).
+
+- **Onboarding with Simit:** name, Turkish city, arrival date and stay, euro funding (live lira conversion), housing, lifestyle, phone from abroad (IMEI explanation), then a reveal of the safe daily allowance.
+- **Home:** Simit reacts to the budget, the streak and the time of day; a ring shows what is left today; quick-add chips (çay, simit, lunch…); an "I spent nothing today" check-in; arrival quest progress with an IMEI countdown; demo places that fit today's budget.
+- **🐟 Logging streak:** a day counts when you log spending or check in with no spending. Check-ins also count as logged days for the forecast.
+- **Plan:** unspent funding, forecast, monthly breakdown, editable money assumptions with sources, trip settings.
+- **Arrival:** residence permit, GSS, IMEI, SIM and transit card as quests; marking one paid releases its reserve.
+- **Me:** streak calendar, spending history, install instructions, "start over" with confirmation.
+- **PWA:** `manifest.webmanifest`, icons and `sw.js` (network first, cached copy offline). On a phone: open the page, then "Add to Home Screen".
+
+The earlier step-by-step walkthrough (reviews, receipt photos) is still at `dist/classic.html` and shares the same local data.
+
 ## Run and test
 
-Serve `dist/` with any static server, for example:
+Serve `dist/` with any static server (service workers need http, not a file opened directly), for example:
 
 ```sh
 python3 -m http.server 8080 --directory dist
-node --test tests/student-journey.test.cjs
+node --test tests/student-journey.test.cjs tests/mobile-app.test.cjs
 ```
 
 No package installation, API keys or paid services required.
@@ -47,7 +61,7 @@ Profiles, reviews, expenses and resized receipt photos use localStorage only. Th
 
 ## Validation
 
-See `tests/student-journey.test.cjs` and `TESTING.md`. Run `node --test tests/student-journey.test.cjs` (26 tests: currency conversion, assumptions, one-off items, city selection, migration and the earlier journey). The plan and budget pages were checked in a browser at desktop width and at 375 px mobile width in November 2026.
+See `tests/student-journey.test.cjs` and `TESTING.md`. Run `node --test tests/student-journey.test.cjs tests/mobile-app.test.cjs` (41 tests: currency conversion, assumptions, one-off items, city selection, migration, the classic journey, and the mobile app: onboarding, quick add, streak and check-ins, today's budget, arrival quests, Simit's moods, reset and PWA files). In November 2026 the mobile app was checked at 390 px and in the desktop phone frame, and the service worker was verified to install and cache the app shell.
 
 ## Deployment
 

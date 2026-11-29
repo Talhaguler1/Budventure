@@ -56,6 +56,8 @@ function normalize(raw){
  const toTRY=(amount)=>legacy?amount*RATE_DEFAULT.rate:amount;
  s.expenses=(Array.isArray(s.expenses)?s.expenses:[]).filter(e=>e&&Number.isFinite(e.amount)&&e.amount>=0).map((e,i)=>({...e,id:e.id||'legacy-expense-'+i,category:e.category||'Food',date:String(e.date||s.start).slice(0,10),amount:toTRY(e.amount),rate:legacy?RATE_DEFAULT.rate:num(e.rate,1,1000,s.rate),...(legacy?{originalEUR:e.amount}:{})}));
  s.reviews=(Array.isArray(s.reviews)?s.reviews:[]).filter(Boolean).map((r,i)=>({...r,id:r.id||'legacy-review-'+i,...(legacy&&Number.isFinite(r.amount)?{amount:r.amount*RATE_DEFAULT.rate,originalEUR:r.amount}:{})}));
+ // Days the student confirmed spending nothing; they count as logged days.
+ s.checkins=[...new Set((Array.isArray(s.checkins)?s.checkins:[]).filter(d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(day(d))))].sort().slice(-400);
  if(legacy)s.migratedFromEUR=true;
  return s}
 function monthlyRows(s,profile=s.profile,housing=s.housing){
@@ -90,12 +92,16 @@ function calculate(s,now=today()){
  let G=0;for(let k=0;k<remainingDays;k++)G+=g(viewD+k);
  const daily=G>0?Math.max(0,flexRemaining/G):0;
  const plannedFlexMonthly=(c.food+c.fun+c.personal)*f*level;
- const completed=valid.filter(e=>e.date<now&&isFlex(e)),recent=completed.filter(e=>day(e.date)>=Math.max(startD,nowD-14)),windowDays=Math.min(14,elapsed),distinct=new Set(recent.map(e=>e.date)).size,hasTrend=windowDays>=3&&distinct>=3,rate=hasTrend?recent.reduce((a,e)=>a+e.amount,0)/windowDays:plannedFlexMonthly*s.months/days;
+ const completed=valid.filter(e=>e.date<now&&isFlex(e)),recent=completed.filter(e=>day(e.date)>=Math.max(startD,nowD-14)),windowDays=Math.min(14,elapsed),distinct=new Set([...recent.map(e=>e.date),...(s.checkins||[]).filter(d=>d<now&&d>=s.start&&day(d)>=Math.max(startD,nowD-14))]).size,hasTrend=windowDays>=3&&distinct>=3,rate=hasTrend?recent.reduce((a,e)=>a+e.amount,0)/windowDays:plannedFlexMonthly*s.months/days;
  const todayFlex=valid.filter(e=>e.date===now&&isFlex(e)).reduce((a,e)=>a+e.amount,0),g0=g(nowD),futureFlexible=before?rate*G:ended?0:rate*(G-g0)+Math.max(0,rate-todayFlex)*g0;
  const projected=spent+fixedRemaining+futureFlexible+reserve+setupRemaining,projectedGap=Math.max(0,projected-s.budget),short=Math.max(0,total-s.budget);
  const required=setup.filter(x=>x.included&&x.official).reduce((a,x)=>a+x.costEUR,0),minimum=planTotal(s,now,0,'Student residence')+required;
  const drift=((1+s.inflation/100)/(1+s.fx/100)-1)*100;
  return {rows:shownRows,monthly,monthlyEUR:monthly/R(viewD),total,reserve,days,elapsed,remainingDays,end,before,ended,spent,spentTRY,remaining,remainingTRY:remaining*s.rate,fixedRemaining,flexRemaining,daily,rate,hasTrend,projected,projectedGap,short,minimum,overBudget:remaining<0,setup,setupTotal,setupRemaining,drift,imeiDeadline:fromDay(startD+120)};
 }
-const api={cities,housingTypes,lifestyles,setupItems,FIXED,PRICE_BASE,RATE_DEFAULT,ASSUMPTIONS,today,day,endDate,defaults,normalize,calculate};root.Budget=api;if(typeof module!=='undefined')module.exports=api;
+// Today's flexible budget: the allowance at the start of today minus today's flexible spending.
+function todayBudget(s,now=today()){const flex=e=>e.date===now&&!FIXED.includes(e.category)&&e.category!=='Setup',start=calculate({...s,expenses:s.expenses.filter(e=>!flex(e))},now).daily,spent=s.expenses.filter(flex).reduce((a,e)=>a+e.amount,0);return {start,spent,left:start-spent}}
+// Consecutive logged days (an expense or a no-spend check-in). Today does not break the streak until it is over.
+function streak(s,now=today()){const logged=new Set([...s.expenses.map(e=>e.date),...(s.checkins||[])]),nowD=day(now);let d=logged.has(now)?nowD:nowD-1,count=0;while(logged.has(fromDay(d))){count++;d--}return {count,today:logged.has(now)}}
+const api={todayBudget,streak,fromDay,cities,housingTypes,lifestyles,setupItems,FIXED,PRICE_BASE,RATE_DEFAULT,ASSUMPTIONS,today,day,endDate,defaults,normalize,calculate};root.Budget=api;if(typeof module!=='undefined')module.exports=api;
 })(globalThis);
