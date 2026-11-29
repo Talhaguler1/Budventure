@@ -44,6 +44,10 @@
 
 - [x] [CLAUDE-M] Demoda "Your first 30 days" kontrol listesi (kayıt, SIM, vergi no, ikamet, sigorta, ulaşım kartı, banka, IMEI): geliş tarihine göre tarih, plandan maliyet, rehber linkleri, ana ekranda sıradaki adım; service worker artık her istekte sunucuyu kontrol ediyor; 50 test; site kopyası eşitlendi.
 
+- [x] [CLAUDE-S] SEO kontrolü: tüm Budventure sayfalarına canonical, og:url, og:image; proje sayfasından şehir rehberleri, pratik rehberler ve partners sayfasına link; şehir rehberlerinden pratik rehberlere link (site reposu).
+- [ ] [SEN] Site şablonu (src/routes/__root.tsx) /projeler/budventure altındaki İngilizce sayfalara da <html lang="tr"> veriyor. İçerik main lang="en" ile işaretli, ama doğru çözüm şablonda: /projeler/budventure için lang="en" (partners sayfası iki dilli). Budventure dışı bir dosya olduğu için dokunulmadı; site oturumuna iletilmeli.
+- [ ] [SEN] sponsor/teklif.html tarayıcıda görsel olarak kontrol edilmedi; açıp yazdır önizlemesine bak.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
