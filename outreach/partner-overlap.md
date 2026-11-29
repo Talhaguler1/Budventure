@@ -13,7 +13,7 @@
 Yalnızca Almanya, Polonya, Hollanda, Fransa, İspanya, İtalya ve Belçika tarandı (Türkiye'ye en çok öğrenci gönderdiği söylenen ülkeler ve büyük Erasmus göndericileri).
 
 ## Birden fazla Türk partneri olanlar
-Üç kaynakta birden: **Università di Bologna** (Özyeğin, ODTÜ, Marmara), **Universität Kassel** ve **Universität Regensburg** (ODTÜ, Marmara; Özyeğin kaydı teyit edilecek).
+Üç kaynakta birden: **Università di Bologna** (Özyeğin, ODTÜ, Marmara), **Universität Kassel** ve **Universität Regensburg** (Özyeğin, ODTÜ, Marmara).
 
 İki kaynakta, ikisi de birebir okunmuş:
 | Kurum | Ülke | Türk partnerleri |
@@ -30,7 +30,7 @@ Yalnızca Almanya, Polonya, Hollanda, Fransa, İspanya, İtalya ve Belçika tara
 | Philipps-Universität Marburg | Almanya | ODTÜ, Marmara (İktisat) |
 | Leuphana Universität Lüneburg | Almanya | ODTÜ, Marmara (İktisat) |
 
-İki kaynakta, biri teyit bekleyen Özyeğin kaydı: Liège, NEOMA, Bochum, Bremen, Göttingen, Mannheim, Cattolica, Firenze, Pavia, Salerno, Trento, Adam Mickiewicz, Jagiellonian, Poznan University of Technology.
+İki kaynakta (Özyeğin kaydı canlı sayfadan teyit edildi): Liège, NEOMA, Bochum, Bremen, Göttingen, Mannheim, Cattolica, Firenze, Pavia, Salerno, Trento, Adam Mickiewicz, Jagiellonian, Poznan University of Technology.
 
 ## targets.csv'deki C grubu değişti
 Önceki C grubu "büyük Erasmus göndericisi ama Türk partnerliği bilinmiyor" adaylarıydı. Yerine **en az iki Türk ev sahibinin partner listesinde görünen** 13 kurum kondu (ODTÜ eklendikten sonra yeniden sıralandı; üç kaynaklı olanlar önde). Özyeğin partnerleri ayrıca değerli, çünkü Talha'nın kendi üniversitesine öğrenci gönderiyorlar; ilk mailde "partner kurumunuz Özyeğin'de okuyan bir öğrenciyim" diyebilir.
@@ -53,3 +53,5 @@ Yalnızca Almanya, Polonya, Hollanda, Fransa, İspanya, İtalya ve Belçika tara
 - **Akdeniz:** Sayfa (https://uio.akdeniz.edu.tr/en/erasmus_bilateral_agreements-4130) yalnızca bir KA131 raporuna link veriyor (`app.erasmus.akdeniz.edu.tr/tr/euc-iias/quota-distribution-report-v2`); rapor tarayıcı dışından 404 dönüyor.
 - **Ege:** Bulunan "Anlaşmalı Üniversiteler ve Kuruluşlar" sayfası Erasmus listesi değil, genel ikili anlaşmalar. 2024-25 Erasmus anlaşma listesi sayfası içerik göstermiyor. Diş Hekimliği Fakültesi sayfasında fakülte düzeyinde bir partner tablosu var (dent.ege.edu.tr/tr-23601/.html).
 - **Boğaziçi ve İTÜ:** Güncel partner listesi bulunamadı.
+
+- **Özyeğin teyidi:** Özetten gelen 41 kaydın hepsi canlı partner sayfasında var (Kasım 2026, tarayıcıyla kontrol edildi). "Teyit et" işaretleri kaldırıldı.

@@ -37,8 +37,8 @@ id,group,institution,city_country,why,contact_route,priority,verified,status
 36,B-ESN,Other İzmir sections (about 3 in total),İzmir,Fill from the esn.org list,https://esn.org/sections,3,to verify,todo
 37,B-ESN,ESN Uludağ,Bursa,Future city; low priority,https://esn.org/sections (search: Uludağ),4,to verify,todo
 38,C-sender,Università di Bologna,Italy,"Partner of Özyeğin, ODTÜ and Marmara (economics)",https://www.unibo.it (International Relations / outgoing),1,3 Turkish partners,todo
-39,C-sender,Universität Kassel,Germany,Partner of ODTÜ and Marmara (economics); Özyeğin listing to verify,https://www.uni-kassel.de (International Office),1,2 verified + 1 to verify,todo
-40,C-sender,Universität Regensburg,Germany,Partner of ODTÜ and Marmara (economics); Özyeğin listing to verify,https://www.uni-regensburg.de (International Office),1,2 verified + 1 to verify,todo
+39,C-sender,Universität Kassel,Germany,Partner of Özyeğin, ODTÜ and Marmara (economics),https://www.uni-kassel.de (International Office),1,3 Turkish partners,todo
+40,C-sender,Universität Regensburg,Germany,Partner of Özyeğin, ODTÜ and Marmara (economics),https://www.uni-regensburg.de (International Office),1,3 Turkish partners,todo
 41,C-sender,Tilburg University,Netherlands,Partner of Özyeğin and ODTÜ,https://www.tilburguniversity.edu (International Office),2,2 Turkish partners,todo
 42,C-sender,Sapienza Università di Roma,Italy,Partner of Özyeğin and ODTÜ,https://www.uniroma1.it (International Relations),2,2 Turkish partners,todo
 43,C-sender,Free University of Bozen-Bolzano,Italy,Partner of Özyeğin and Marmara (economics),https://www.unibz.it (International Relations),2,2 Turkish partners,todo
@@ -48,4 +48,4 @@ id,group,institution,city_country,why,contact_route,priority,verified,status
 47,C-sender,Università di Napoli Federico II,Italy,Partner of Özyeğin and ODTÜ,https://www.unina.it (International Relations),3,2 Turkish partners,todo
 48,C-sender,Philipps-Universität Marburg,Germany,Partner of ODTÜ and Marmara (economics),https://www.uni-marburg.de (International Office),3,2 Turkish partners,todo
 49,C-sender,Leuphana Universität Lüneburg,Germany,Partner of ODTÜ and Marmara (economics),https://www.leuphana.de (International Office),3,2 Turkish partners,todo
-50,C-sender,Universität Bremen,Germany,Partner of Marmara (economics); Özyeğin listing to verify,https://www.uni-bremen.de (International Office),3,1 verified + 1 to verify,todo
+50,C-sender,Universität Bremen,Germany,Partner of Özyeğin and Marmara (economics),https://www.uni-bremen.de (International Office),3,2 Turkish partners,todo
