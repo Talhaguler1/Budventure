@@ -12,7 +12,7 @@
 - [ ] [SEN] Değişim öğrencisinin öğrenci İstanbulkart alıp alamadığını ve kart ücretini (₺10 mu ₺140 mı) International Office'ten teyit et.
 - [ ] [SEN] Ocak 2027'de yeni tarifeler çıkınca (IMEI harcı, ikamet kart bedeli, GSS primi) haber ver ya da bir `[CLAUDE-S]` güncelleme işi aç.
 
-- [ ] [CLAUDE-M] Sunumu Türkiye'ye gelen öğrenci hedefine göre güncelle (özet ve taşınacak/değişecek parçalar: yerel `materyal/OZET.md`).
+- [x] [CLAUDE-M] Sunumu Türkiye'ye gelen öğrenci hedefine göre güncelle: yerel `materyal/Budventure-Turkiye.pptx` (14 slayt) ve `materyal/SUNUM-GUNCELLEME.md`. Görsel önizleme yapılamadı (LibreOffice yok) (özet ve taşınacak/değişecek parçalar: yerel `materyal/OZET.md`).
 
 - [x] [CLAUDE-L] Dinamik demo: telefona kurulabilir web app (PWA) ve maskot Simit (İstanbul sokak kedisi) ile onboarding, günlük bütçe halkası, hızlı ekleme, 🐟 seri, geliş görevleri.
 - [x] Demo linki: qualifilab.com/projeler/budventure/app/ (qualifi-41598058 reposunda public/projeler/budventure/app, commit 7ca242b).
@@ -22,6 +22,8 @@
 
 - [ ] [SEN] `outreach/targets.csv`: A grubundaki ofislerin genel e-posta adreslerini kurum sayfalarından teyit et ve ilk 10 maili gönder (önce Özyeğin, Marmara, İTÜ, ODTÜ, Ege, Anadolu, Akdeniz). Gönderim kaydını repo dışında tut.
 - [ ] [CLAUDE-M] C grubu için Türk ev sahibi üniversitelerin partner listelerinden "en çok Türk partneri olan Avrupa üniversiteleri" tablosunu çıkar (`outreach/README.md` yöntemi).
+
+- [ ] [SEN] `materyal/Budventure-Turkiye.pptx` dosyasını PowerPoint'te aç, taşan metin var mı bak; ekip isimlerini ve Türkiye'ye gelen Erasmus sayısını teyit et.
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
