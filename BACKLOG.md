@@ -12,6 +12,8 @@
 - [ ] [SEN] Değişim öğrencisinin öğrenci İstanbulkart alıp alamadığını ve kart ücretini (₺10 mu ₺140 mı) International Office'ten teyit et.
 - [ ] [SEN] Ocak 2027'de yeni tarifeler çıkınca (IMEI harcı, ikamet kart bedeli, GSS primi) haber ver ya da bir `[CLAUDE-S]` güncelleme işi aç.
 
+- [ ] [CLAUDE-M] Sunumu Türkiye'ye gelen öğrenci hedefine göre güncelle (özet ve taşınacak/değişecek parçalar: yerel `materyal/OZET.md`).
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [ ] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA).
