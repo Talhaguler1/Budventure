@@ -31,6 +31,8 @@
 - [x] [CLAUDE-M] Gelen öğrenci anketi (EN, 12 soru, Google Forms'a kopyalanabilir) ve analiz şablonu: `outreach/anket.md`.
 - [ ] [SEN] Anketi Google Forms'a kopyala ve ESN, Özyeğin International Office ve Erasmus gruplarında paylaş (hedef: en az 40 yanıt).
 
+- [x] [CLAUDE-M] Rehber sayfaları: /projeler/budventure/guides/imei, /residence-permit, /banking, /transport (EN, kaynaklı, sitemap'te; site reposu 9b0d2bb). Canlı için Lovable Publish.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
