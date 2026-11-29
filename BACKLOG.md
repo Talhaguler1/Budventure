@@ -35,6 +35,8 @@
 
 - [x] [CLAUDE-S] Partners sayfası taslağı (TR + EN): /projeler/budventure/partners (site reposu 249c12d). Sponsor alanları "planlanan" olarak işaretli; fiyat ve kullanıcı iddiası yok.
 
+- [x] [CLAUDE-M] Demo onboarding ve erişilebilirlik: AA kontrastlı birincil butonlar, görünür odak, klavyeyle Simit, Escape ile kapanan ekleme paneli, ekran okuyucu etiketleri (adım, aria-pressed, gizli emoji), tipik tutar düğmeleri, otomatik odak; 46 test; site kopyası eşitlendi.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
