@@ -27,4 +27,5 @@
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [ ] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA).
 - [ ] [CLAUDE-M] Şehir maliyet rehberi sayfaları (SEO), önce İstanbul.
-- [ ] [CLAUDE-S] Sponsor teklif dosyasının iskeleti (TR).
+- [x] [CLAUDE-S] Sponsor teklif dosyasının iskeleti (TR): `sponsor/teklif-iskeleti.md`.
+- [ ] [SEN] Sponsor paket fiyatları, pilot koşulu (ücretsiz/sembolik), fatura yapısı ve KVKK hukuki teyidi (`sponsor/teklif-iskeleti.md` içindeki [SEN] alanları).
