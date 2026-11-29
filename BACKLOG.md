@@ -42,6 +42,8 @@
 
 - [x] [CLAUDE-M] Sponsor teklif dosyası tamamlandı: sponsor/teklif.html (yazdırılabilir A4, 5 sayfa; banka, GSM, yurt, dil okulu, kafe için yerleşim; Pilot/Dönem/Yıl paketleri; tüm rakamlar hedef olarak etiketli).
 
+- [x] [CLAUDE-M] Demoda "Your first 30 days" kontrol listesi (kayıt, SIM, vergi no, ikamet, sigorta, ulaşım kartı, banka, IMEI): geliş tarihine göre tarih, plandan maliyet, rehber linkleri, ana ekranda sıradaki adım; service worker artık her istekte sunucuyu kontrol ediyor; 50 test; site kopyası eşitlendi.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
