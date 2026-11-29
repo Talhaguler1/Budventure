@@ -25,7 +25,7 @@
 
 - [ ] [SEN] `materyal/Budventure-Turkiye.pptx` dosyasını PowerPoint'te aç, taşan metin var mı bak; ekip isimlerini ve Türkiye'ye gelen Erasmus sayısını teyit et.
 
-- [ ] [CLAUDE-S] Partner tablosuna Boğaziçi, ODTÜ, İTÜ, Ege, Anadolu, Akdeniz listelerini ekle; Özyeğin'in "teyit et" kayıtlarını kontrol et.
+- [ ] [CLAUDE-S] Partner tablosuna Boğaziçi, ODTÜ, İTÜ, Ege, Anadolu, Akdeniz listelerini ekle; Özyeğin'in "teyit et" kayıtlarını kontrol et. **Kaldığı yer:** ODTÜ listesi yalnızca XLSX'te (link `outreach/partner-overlap.md` içinde), Boğaziçi sayfası yönlendiriyor, diğer dördünün sayfası bulunamadı. Sıradaki adım ODTÜ XLSX'ini indirip filtrelemek.
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).

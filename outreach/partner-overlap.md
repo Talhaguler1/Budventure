@@ -30,3 +30,10 @@ Yalnızca Almanya, Polonya, Hollanda, Fransa, İspanya, İtalya ve Belçika tara
 - Boğaziçi, ODTÜ, İTÜ, Ege, Anadolu ve Akdeniz'in güncel partner sayfalarını bulup aynı tabloya eklemek. Kesişim büyüdükçe sıralama güçlenir.
 - "Özet, teyit et" işaretli Özyeğin kayıtlarını canlı sayfadan kontrol etmek.
 - Erasmus+ veri panosundan ülke bazında Türkiye'ye gelen öğrenci sayılarını eklemek.
+
+## İkinci tur notları (Kasım 2026, yarım kaldı)
+| Üniversite | Ne bulundu | Sonraki adım |
+|---|---|---|
+| ODTÜ | Partner sayfası (http://ico.metu.edu.tr/metu-partners) ve Erasmus alt sayfası (http://ico.metu.edu.tr/erasmus-eu-agreements-0) isim vermiyor; liste yalnızca XLSX dosyalarında. En güncel olanı: "Erasmus Agreements List for Student Exchange", 24.10.2024 (`/system/files/student_mobility_agreement_ilan_asof23.10.2024_0.xlsx`). | XLSX'i indirip ülke sütununa göre filtrelemek (dosya indirmesi gerektiği için bu turda yapılmadı). |
+| Boğaziçi | `intl.bogazici.edu.tr/erasmus-partners` ana siteye yönlendiriyor. | Doğru partner sayfasını uluslararası ofisin sitesinden bulmak. |
+| İTÜ, Ege, Anadolu, Akdeniz | Aramada kendi partner listeleri çıkmadı; yalnızca karşı tarafın (yabancı üniversitelerin) listelerinde adları geçiyor. | Her birinin Erasmus ofisi sayfasında "partner/anlaşmalar" bölümünü elle bulmak ya da Erasmus Without Papers panosuna bakmak. |
