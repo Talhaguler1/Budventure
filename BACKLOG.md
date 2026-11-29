@@ -51,6 +51,8 @@
 - [x] [CLAUDE-M] Pazar büyüklüğü: PAZAR.md (Avrupa Komisyonu verisiyle Türkiye'ye gelen Erasmus+ öğrencileri 2018–2024; YÖK uluslararası öğrenci ve şehir dağılımı; senaryolu SAM). Sponsor dosyası ve sunumun 8. slaytı güncellendi.
 - [ ] [SEN] Türkiye Ulusal Ajansı'ndan Türkiye'ye gelen Erasmus+ öğrencilerinin yükseköğretim payını ve şehir/ülke kırılımını iste (PAZAR.md, açık sorular).
 
+- [x] [CLAUDE-M] Rakip ve muadil uygulamalar: RAKIPLER.md (seyahat bütçe, genel bütçe ve banka, Türkiye rehber kaynakları; fiyat, Türkiye desteği, konumlandırma).
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
