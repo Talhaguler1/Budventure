@@ -53,6 +53,9 @@
 
 - [x] [CLAUDE-M] Rakip ve muadil uygulamalar: RAKIPLER.md (seyahat bütçe, genel bütçe ve banka, Türkiye rehber kaynakları; fiyat, Türkiye desteği, konumlandırma).
 
+- [x] [CLAUDE-S] Sponsor adayları: sponsor/adaylar.csv (7 banka, 3 GSM, 4 yurt platformu, 4 yurt markası/yurt, dil okulu ve kafe kategorileri, 2 tamamlayıcı para servisi; kamuya açık kaynaklı, kişi adı yok).
+- [ ] [CLAUDE-S] Dil okulları (şehir bazında TÖMER benzeri merkezler) ve İstanbul pilot kampüsü çevresindeki öğrenci indirimli kafeler için aday listesini genişlet.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
