@@ -1,88 +1,176 @@
-country,partner,turkish_partners,count
-Germany,Universität Bremen,"Marmara İktisat (2019); Özyeğin (özet, teyit et)",2
-Germany,Universität Kassel,"Marmara İktisat (2019); Özyeğin (özet, teyit et)",2
-Germany,Universität Regensburg,"Marmara İktisat (2019); Özyeğin (özet, teyit et)",2
-Italy,Free University of Bozen-Bolzano,Marmara İktisat (2019); Özyeğin,2
-Italy,Università Cattolica del Sacro Cuore,"Marmara İktisat (2019); Özyeğin (özet, teyit et)",2
-Italy,Università di Bologna,Marmara İktisat (2019); Özyeğin,2
-Poland,University of Lodz,Marmara İktisat (2019); Özyeğin,2
-Spain,Universidad de Zaragoza,Marmara İktisat (2019); Özyeğin,2
-Belgium,Erasmus Brussels University of Applied Sciences and Arts,"Özyeğin (özet, teyit et)",1
-Belgium,ICHEC Brussels Management School,Marmara İktisat (2019),1
-Belgium,Thomas More University of Applied Sciences,Özyeğin,1
-Belgium,University of Liège,"Özyeğin (özet, teyit et)",1
-France,Audencia Business School,"Özyeğin (özet, teyit et)",1
-France,BESIGN The Sustainable Design School,Özyeğin,1
-France,ESDES Lyon Business School,Özyeğin,1
-France,IESEG School of Management,Özyeğin,1
-France,IPSA,"Özyeğin (özet, teyit et)",1
-France,KEDGE Business School,"Özyeğin (özet, teyit et)",1
-France,NEOMA Business School,"Özyeğin (özet, teyit et)",1
-France,Paris School of Business,"Özyeğin (özet, teyit et)",1
-France,Université Toulouse Paul Sabatier III,Özyeğin,1
-France,Université de Lille,Marmara İktisat (2019),1
-France,emlyon business school,"Özyeğin (özet, teyit et)",1
-Germany,Aachen University of Applied Sciences,Özyeğin,1
-Germany,Alice Salomon Hochschule Berlin,"Özyeğin (özet, teyit et)",1
-Germany,Berlin School of Economics and Law,Marmara İktisat (2019),1
-Germany,Christian-Albrechts-Universität zu Kiel,Marmara İktisat (2019),1
-Germany,Constructor University,"Özyeğin (özet, teyit et)",1
-Germany,Duale Hochschule Baden-Württemberg Mosbach,Özyeğin,1
-Germany,Europa-Universität Viadrina,"Özyeğin (özet, teyit et)",1
-Germany,Hochschule Pforzheim,"Özyeğin (özet, teyit et)",1
-Germany,Karlsruhe Institute of Technology,"Özyeğin (özet, teyit et)",1
-Germany,Katholische Hochschule Mainz,"Özyeğin (özet, teyit et)",1
-Germany,Leuphana Universität Lüneburg,Marmara İktisat (2019),1
-Germany,Martin-Luther-Universität Halle-Wittenberg,"Özyeğin (özet, teyit et)",1
-Germany,OWL University of Applied Sciences and Arts,Özyeğin,1
-Germany,Philipps-Universität Marburg,Marmara İktisat (2019),1
-Germany,Ruhr-Universität Bochum,"Özyeğin (özet, teyit et)",1
-Germany,Universität Bayreuth,Marmara İktisat (2019),1
-Germany,Universität Göttingen,"Özyeğin (özet, teyit et)",1
-Germany,Universität Mannheim,"Özyeğin (özet, teyit et)",1
-Germany,Universität Osnabrück,"Özyeğin (özet, teyit et)",1
-Italy,AANT Accademia delle Arti e Nuove Tecnologie,Özyeğin,1
-Italy,Politecnico di Bari,Özyeğin,1
-Italy,Politecnico di Milano,Özyeğin,1
-Italy,Politecnico di Torino,Özyeğin,1
-Italy,Sapienza Università di Roma,Özyeğin,1
-Italy,Università G. d'Annunzio Chieti-Pescara,Özyeğin,1
-Italy,Università Mediterranea di Reggio Calabria,Özyeğin,1
-Italy,Università Roma Tre,Özyeğin,1
-Italy,Università degli Studi della Campania Luigi Vanvitelli,Özyeğin,1
-Italy,Università degli Studi di Ferrara,Özyeğin,1
-Italy,Università degli Studi di Palermo,Özyeğin,1
-Italy,Università di Bari Aldo Moro,"Özyeğin (özet, teyit et)",1
-Italy,Università di Cagliari,Özyeğin,1
-Italy,Università di Firenze,"Özyeğin (özet, teyit et)",1
-Italy,Università di Modena e Reggio Emilia,"Özyeğin (özet, teyit et)",1
-Italy,Università di Napoli Federico II,Özyeğin,1
-Italy,Università di Pavia,"Özyeğin (özet, teyit et)",1
-Italy,Università di Salerno,"Özyeğin (özet, teyit et)",1
-Italy,Università di Trento,"Özyeğin (özet, teyit et)",1
-Netherlands,Amsterdam University of Applied Sciences,"Özyeğin (özet, teyit et)",1
-Netherlands,Eindhoven University of Technology,"Özyeğin (özet, teyit et)",1
-Netherlands,Fontys University of Applied Sciences,Marmara İktisat (2019),1
-Netherlands,Maastricht University,Özyeğin,1
-Netherlands,Tilburg University,Özyeğin,1
-Netherlands,Zuyd University of Applied Sciences,"Özyeğin (özet, teyit et)",1
-Poland,Adam Mickiewicz University,"Özyeğin (özet, teyit et)",1
-Poland,Bialystok University of Technology,Marmara İktisat (2019),1
-Poland,Cracow University of Technology,Özyeğin,1
-Poland,Jagiellonian University,"Özyeğin (özet, teyit et)",1
-Poland,Lodz University of Technology,Özyeğin,1
-Poland,Opole University of Technology,Özyeğin,1
-Poland,Poznan University of Technology,"Özyeğin (özet, teyit et)",1
-Poland,Silesian University of Technology,Özyeğin,1
-Poland,University of Bialystok,"Özyeğin (özet, teyit et)",1
-Poland,University of Information Technology and Management in Rzeszow,"Özyeğin (özet, teyit et)",1
-Poland,University of Szczecin,"Özyeğin (özet, teyit et)",1
-Poland,Warsaw School of Economics (SGH),Marmara İktisat (2019),1
-Spain,IE University,Özyeğin,1
-Spain,"UDIT University School of Design, Innovation and Technology",Özyeğin,1
-Spain,Universidad Cardenal Herrera,Özyeğin,1
-Spain,Universidad Carlos III de Madrid,Marmara İktisat (2019),1
-Spain,Universidad Politécnica de Madrid,"Özyeğin (özet, teyit et)",1
-Spain,Universidad de Sevilla,Özyeğin,1
-Spain,Universitat de Girona,"Özyeğin (özet, teyit et)",1
-Spain,Universitat de València,"Özyeğin (özet, teyit et)",1
+country,partner,erasmus_code,turkish_partners,count
+Italy,Università di Bologna,I BOLOGNA01,Marmara İktisat (2019); ODTÜ (2024); Özyeğin,3
+Germany,Universität Kassel,D KASSEL01,"Marmara İktisat (2019); ODTÜ (2024); Özyeğin (özet, teyit et)",3
+Germany,Universität Regensburg,D REGENSB01,"Marmara İktisat (2019); ODTÜ (2024); Özyeğin (özet, teyit et)",3
+Germany,Leuphana Universität Lüneburg,D LUNEBUR01,Marmara İktisat (2019); ODTÜ (2024),2
+Germany,Philipps-Universität Marburg,D MARBURG01,Marmara İktisat (2019); ODTÜ (2024),2
+Italy,Free University of Bozen-Bolzano,,Marmara İktisat (2019); Özyeğin,2
+Italy,Sapienza Università di Roma,I ROMA01,ODTÜ (2024); Özyeğin,2
+Italy,Università degli Studi della Campania Luigi Vanvitelli,I NAPOLI09,ODTÜ (2024); Özyeğin,2
+Italy,Università di Cagliari,I CAGLIAR01,ODTÜ (2024); Özyeğin,2
+Italy,Università di Napoli Federico II,I NAPOLI01,ODTÜ (2024); Özyeğin,2
+Netherlands,Tilburg University,NL TILBURG01,ODTÜ (2024); Özyeğin,2
+Poland,Lodz University of Technology,PL LODZ02,ODTÜ (2024); Özyeğin,2
+Poland,University of Lodz,,Marmara İktisat (2019); Özyeğin,2
+Spain,Universidad de Zaragoza,,Marmara İktisat (2019); Özyeğin,2
+Belgium,University of Liège,B LIEGE01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+France,NEOMA Business School,F REIMS25,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Germany,Ruhr-Universität Bochum,D BOCHUM01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Germany,Universität Bremen,,"Marmara İktisat (2019); Özyeğin (özet, teyit et)",2
+Germany,Universität Göttingen,D GOTTING01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Germany,Universität Mannheim,D MANNHEI01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Italy,Università Cattolica del Sacro Cuore,,"Marmara İktisat (2019); Özyeğin (özet, teyit et)",2
+Italy,Università di Firenze,I FIRENZE01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Italy,Università di Pavia,I PAVIA01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Italy,Università di Salerno,I SALERNO01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Italy,Università di Trento,I TRENTO01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Poland,Adam Mickiewicz University,PL POZNAN01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Poland,Jagiellonian University,PL KRAKOW01,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Poland,Poznan University of Technology,PL POZNAN02,"ODTÜ (2024); Özyeğin (özet, teyit et)",2
+Belgium,Antwerp University,B ANTWERP01,ODTÜ (2024),1
+Belgium,ICHEC Brussels Management School,,Marmara İktisat (2019),1
+Belgium,Thomas More University of Applied Sciences,,Özyeğin,1
+Belgium,Transnational University of Limburg,B DIEPENB01,ODTÜ (2024),1
+Belgium,Université Libre de Bruxelles,B BRUXEL04,ODTÜ (2024),1
+Belgium,Université catholique de Louvain,B LOUVAIN01,ODTÜ (2024),1
+Belgium,VIVES University College,BE BRUGGE11,ODTÜ (2024),1
+Belgium,Vrije Universiteit Brussel,B BRUSSEL01,ODTÜ (2024),1
+France,BESIGN The Sustainable Design School,,Özyeğin,1
+France,Bordeaux INP (ENSPIMA),F BORDEAU54,ODTÜ (2024),1
+France,CY CERGY PARIS UNIVERSITE (former Ecole Internationale des Sciences du Traitement de l'Information EISTI),F CERGY-P11,ODTÜ (2024),1
+France,ESDES Lyon Business School,,Özyeğin,1
+France,Ecole Biologique Industrielle (EBO),F CERGY 08,ODTÜ (2024),1
+France,Ecole Nationale Superieure D'Architecture de Paris La Villette (ENSAPLV),F PARIS126,ODTÜ (2024),1
+France,Ecole Nationale Superieure Mechanique & Aerotechnique (ISAE-ENSMA),F POITIER05,ODTÜ (2024),1
+France,Ecole Nationale Supérieure de Creation Industrielle (ENSCI-Les Ateliers),F PARIS174,ODTÜ (2024),1
+France,Ecole Nationale Supérieure des Mines de Saint-Etienne,F ST-ETIE06,ODTÜ (2024),1
+France,"Ecole Speciale Des Travaux Publics, Du Batiment Et De L'industrie",F PARIS068,ODTÜ (2024),1
+France,Ecole d'Ingenieurs Esme Sudria (ESME),F IVRY-SE01,ODTÜ (2024),1
+France,Ecole des mines d'Ales,F ALES02,ODTÜ (2024),1
+France,FONDATION ECOLE POLYTECHNIQUE FEMININE EPF,F SCEAUX01,ODTÜ (2024),1
+France,IESEG School of Management,,Özyeğin,1
+France,Institut Mines-Telecom Business School,F EVRY12,ODTÜ (2024),1
+France,Sciences Po Rennes,F RENNES28,ODTÜ (2024),1
+France,Sorbonne University,F PARIS468,ODTÜ (2024),1
+France,Telecom SudParis,F EVRY11,ODTÜ (2024),1
+France,Universite Grenoble Alpes (old University of Joseph Fourier in Grenoble),F GRENOBL55,ODTÜ (2024),1
+France,Universite Lyon 1 Claude Bernard,F LYON01,ODTÜ (2024),1
+France,Universite de Technologie de Compiegne,F COMPIEG01,ODTÜ (2024),1
+France,"University of Nantes (UFR History, Art History and Archaeology)",F NANTES01,ODTÜ (2024),1
+France,University of Paris Cite,F PARIS482,ODTÜ (2024),1
+France,University of Strasbourg,F STRASBO48,ODTÜ (2024),1
+France,University of Technology at Belfort and Montbeliard (UTBM),F BELFORT06,ODTÜ (2024),1
+France,University of Tours (Polytechnic Tours),F TOURS01,ODTÜ (2024),1
+France,Université Toulouse Paul Sabatier III,,Özyeğin,1
+France,Université de Lille,,Marmara İktisat (2019),1
+Germany,Aachen University of Applied Sciences,,Özyeğin,1
+Germany,Bauhaus-Universität Weimar,D WEIMAR01,ODTÜ (2024),1
+Germany,Berlin School of Economics and Law,,Marmara İktisat (2019),1
+Germany,Berlin University of Applied Sciences and Technology (former Beuth University of Applied Sciences),D BERLIN04,ODTÜ (2024),1
+Germany,Bielefeld University,D BIELEFE01,ODTÜ (2024),1
+Germany,Braunschweig University of Art,D BRAUNSC02,ODTÜ (2024),1
+Germany,Braunschweig University of Technology,D BRAUNSC01,ODTÜ (2024),1
+Germany,Chemnitz University of Technology,D CHEMNIT01,ODTÜ (2024),1
+Germany,Christian-Albrechts-Universität zu Kiel,,Marmara İktisat (2019),1
+Germany,Clausthal University of Technology,D CLAUSTH01,ODTÜ (2024),1
+Germany,Duale Hochschule Baden-Württemberg Mosbach,,Özyeğin,1
+Germany,Freie Universitaet Berlin,D BERLIN01,ODTÜ (2024),1
+Germany,Goethe University Frankfurt am Main,D FRANKFU01,ODTÜ (2024),1
+Germany,HafenCity University Hamburg,D HAMBURG12,ODTÜ (2024),1
+Germany,Humboldt University Berlin,D BERLIN13,ODTÜ (2024),1
+Germany,Johannes Gutenberg University of Mainz,D MAINZ01,ODTÜ (2024),1
+Germany,Kempten University of Applied Sciences,D KEMPTEN01,ODTÜ (2024),1
+Germany,Neu-Ulm University of Applied Sciences,D ULM03,ODTÜ (2024),1
+Germany,OWL University of Applied Sciences and Arts,,Özyeğin,1
+Germany,Osnabrück University (Institute of Cognitive Science),D OSNABRU01,ODTÜ (2024),1
+Germany,Otto von Guericke University Magdeburg,D MAGDEBU01,ODTÜ (2024),1
+Germany,RHEINLAND-PFALZISCHE TECHNISCHE UNIVERSITAT (old University of Kaiserslautern),D KAISER01,ODTÜ (2024),1
+Germany,SRH Hochschule Hiedelberg,D HEIDELB05,ODTÜ (2024),1
+Germany,Saarland University,D SAARBRU01,ODTÜ (2024),1
+Germany,TU Dortmund,D DORTMUN01,ODTÜ (2024),1
+Germany,University of Bonn,D BONN01,ODTÜ (2024),1
+Germany,University of Cologne,D KOLN01,ODTÜ (2024),1
+Germany,University of Duisburg Essen,D ESSEN04,ODTÜ (2024),1
+Germany,University of Hamburg,D HAMBURG01,ODTÜ (2024),1
+Germany,University of Hildesheim,D HILDESH01,ODTÜ (2024),1
+Germany,University of Konstanz,D KONSTAN01,ODTÜ (2024),1
+Germany,University of Oldenburg,D OLDENBU01,ODTÜ (2024),1
+Germany,University of Paderborn,D PADERBO01,ODTÜ (2024),1
+Germany,University of Stuttgart,D STUTTGA01,ODTÜ (2024),1
+Germany,University of Trier,D TRIER01,ODTÜ (2024),1
+Germany,University of Ulm,D ULM01,ODTÜ (2024),1
+Germany,Universität Bayreuth,,Marmara İktisat (2019),1
+Italy,AANT Accademia delle Arti e Nuove Tecnologie,,Özyeğin,1
+Italy,Ca' Foscari University of Venice,I VENEZIA01,ODTÜ (2024),1
+Italy,G. d'Annunzio University of Chieti-Pescara,I CHIETI01,ODTÜ (2024),1
+Italy,Politecnico di Bari,,Özyeğin,1
+Italy,Politecnico di Milano,,Özyeğin,1
+Italy,Politecnico di Torino,,Özyeğin,1
+Italy,Universita Degli Studi di Napoli Parthenope,I NAPOLI03,ODTÜ (2024),1
+Italy,University of Milan (Universita degli Studi di Milano),I MILANO01,ODTÜ (2024),1
+Italy,University of Rome Tor Vergata,I ROMA02,ODTÜ (2024),1
+Italy,Università G. d'Annunzio Chieti-Pescara,,Özyeğin,1
+Italy,Università Mediterranea di Reggio Calabria,,Özyeğin,1
+Italy,Università Roma Tre,,Özyeğin,1
+Italy,Università degli Studi di Ferrara,,Özyeğin,1
+Italy,Università degli Studi di Palermo,,Özyeğin,1
+Netherlands,Fontys University of Applied Sciences,,Marmara İktisat (2019),1
+Netherlands,Maastricht University,,Özyeğin,1
+Netherlands,NHL University of Applied Sciences,NL LEEUWAR01,ODTÜ (2024),1
+Netherlands,TU Eindhoven (Dept. of Built Environment),NL EINDHOV17,ODTÜ (2024),1
+Netherlands,The Hague University of Applied Sciences,NL S-GRAVE13,ODTÜ (2024),1
+Netherlands,University of Groningen (Faculty of Economics and Business),NL GRONING01,ODTÜ (2024),1
+Netherlands,Utrecht University,NL UTRECHT01,ODTÜ (2024),1
+Poland,AGH University of Science and Technology,PL KRAKOW02,ODTÜ (2024),1
+Poland,Academy of Fine Arts in Gdansk,PL GDANSK05,ODTÜ (2024),1
+Poland,Bialystok University of Technology,,Marmara İktisat (2019),1
+Poland,Cracow University of Technology,,Özyeğin,1
+Poland,Gdansk University of Technology,PL GDANSK02,ODTÜ (2024),1
+Poland,Kazimierz Wielki University,PL BYDGOSZ01,ODTÜ (2024),1
+Poland,Maria Curie-Sklodowska University in Lublin,PL LUBLIN01,ODTÜ (2024),1
+Poland,Opole University of Technology,,Özyeğin,1
+Poland,Pedagogical University of Cracow,PL KRAKOW05,ODTÜ (2024),1
+Poland,Silesian University of Technology,,Özyeğin,1
+Poland,University of Warsaw (Faculty of Political Science and International Studies),PL WARSZAW01,ODTÜ (2024),1
+Poland,University of Wroclaw,PL WROCLAW01,ODTÜ (2024),1
+Poland,Warsaw School of Economics (SGH),,Marmara İktisat (2019),1
+Poland,Wroclaw University of Science And Technology (Wroclaw Polytechnic),PL WROCLAW02,ODTÜ (2024),1
+Spain,Complutense University Madrid,E MADRID03,ODTÜ (2024),1
+Spain,IE University,,Özyeğin,1
+Spain,"UDIT University School of Design, Innovation and Technology",,Özyeğin,1
+Spain,UNIVERSIDAD DE CASTILLA - LA MANCHA,E CIUDA-R01,ODTÜ (2024),1
+Spain,Universidad Cardenal Herrera,,Özyeğin,1
+Spain,Universidad Carlos III de Madrid,,Marmara İktisat (2019),1
+Spain,Universidad de Cadiz,E CADIZ01,ODTÜ (2024),1
+Spain,Universidad de Sevilla,,Özyeğin,1
+Spain,University of Alicante,E ALICANT01,ODTÜ (2024),1
+Spain,University of Barcelona,E BARCELO01,ODTÜ (2024),1
+Spain,University of Huelva,E HUELVA01,ODTÜ (2024),1
+Spain,University of Murcia,E MURCIA01,ODTÜ (2024),1
+Spain,University of Salamanca,E SALAMAN02,ODTÜ (2024),1
+Spain,University of Valladolid,E VALLADO01,ODTÜ (2024),1
+Belgium,Erasmus Brussels University of Applied Sciences and Arts,,"Özyeğin (özet, teyit et)",1
+France,Audencia Business School,,"Özyeğin (özet, teyit et)",1
+France,IPSA,,"Özyeğin (özet, teyit et)",1
+France,KEDGE Business School,,"Özyeğin (özet, teyit et)",1
+France,Paris School of Business,,"Özyeğin (özet, teyit et)",1
+France,emlyon business school,,"Özyeğin (özet, teyit et)",1
+Germany,Alice Salomon Hochschule Berlin,,"Özyeğin (özet, teyit et)",1
+Germany,Constructor University,,"Özyeğin (özet, teyit et)",1
+Germany,Europa-Universität Viadrina,,"Özyeğin (özet, teyit et)",1
+Germany,Hochschule Pforzheim,,"Özyeğin (özet, teyit et)",1
+Germany,Karlsruhe Institute of Technology,,"Özyeğin (özet, teyit et)",1
+Germany,Katholische Hochschule Mainz,,"Özyeğin (özet, teyit et)",1
+Germany,Martin-Luther-Universität Halle-Wittenberg,,"Özyeğin (özet, teyit et)",1
+Germany,Universität Osnabrück,,"Özyeğin (özet, teyit et)",1
+Italy,Università di Bari Aldo Moro,,"Özyeğin (özet, teyit et)",1
+Italy,Università di Modena e Reggio Emilia,,"Özyeğin (özet, teyit et)",1
+Netherlands,Amsterdam University of Applied Sciences,,"Özyeğin (özet, teyit et)",1
+Netherlands,Eindhoven University of Technology,,"Özyeğin (özet, teyit et)",1
+Netherlands,Zuyd University of Applied Sciences,,"Özyeğin (özet, teyit et)",1
+Poland,University of Bialystok,,"Özyeğin (özet, teyit et)",1
+Poland,University of Information Technology and Management in Rzeszow,,"Özyeğin (özet, teyit et)",1
+Poland,University of Szczecin,,"Özyeğin (özet, teyit et)",1
+Spain,Universidad Politécnica de Madrid,,"Özyeğin (özet, teyit et)",1
+Spain,Universitat de Girona,,"Özyeğin (özet, teyit et)",1
+Spain,Universitat de València,,"Özyeğin (özet, teyit et)",1
