@@ -2,7 +2,7 @@
   "name": "Budventure: your semester in Türkiye",
   "short_name": "Budventure",
   "description": "Plan and track your exchange semester in Türkiye: euro funding, lira spending, arrival paperwork and a safe daily allowance. With Simit the cat.",
-  "start_url": "./",
+  "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
