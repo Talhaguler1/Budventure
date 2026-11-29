@@ -15,7 +15,9 @@
 - [ ] [CLAUDE-M] Sunumu Türkiye'ye gelen öğrenci hedefine göre güncelle (özet ve taşınacak/değişecek parçalar: yerel `materyal/OZET.md`).
 
 - [x] [CLAUDE-L] Dinamik demo: telefona kurulabilir web app (PWA) ve maskot Simit (İstanbul sokak kedisi) ile onboarding, günlük bütçe halkası, hızlı ekleme, 🐟 seri, geliş görevleri.
-- [ ] [SEN] Demo linki için karar: GitHub Pages'te mi yayınlansın (repo public), yoksa qualifilab.com altında mı?
+- [x] Demo linki: qualifilab.com/projeler/budventure/app/ (qualifi-41598058 reposunda public/projeler/budventure/app, commit 7ca242b).
+- [ ] [SEN] Lovable'da Publish et; sonra telefondan qualifilab.com/projeler/budventure/app/index.html adresini aç ve ana ekrana ekle.
+- [ ] [CLAUDE-S] Budventure dist/ değişince site reposundaki kopyayı güncelle (şimdilik elle kopyalanıyor).
 - [ ] [SEN] Görüşmelerde Simit'e ve seri (streak) fikrine tepkileri not al: motive ediyor mu, çocukça mı buluyorlar?
 
 ## Sonra
