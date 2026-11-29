@@ -15,7 +15,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Università di Bologna has exchange agreements with Özyeğin University, Middle East Technical University (METU) and Marmara University (Faculty of Economics), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Università di Bologna has exchange agreements with Özyeğin University, Middle East Technical University (METU) and Marmara University (Faculty of Economics), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
@@ -102,7 +102,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Tilburg University has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Tilburg University has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
@@ -131,7 +131,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Sapienza Università di Roma has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Sapienza Università di Roma has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
@@ -247,7 +247,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Lodz University of Technology has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Lodz University of Technology has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
@@ -276,7 +276,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Università di Napoli Federico II has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Università di Napoli Federico II has exchange agreements with Özyeğin University and Middle East Technical University (METU), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
@@ -305,7 +305,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Philipps-Universität Marburg has exchange agreements with Middle East Technical University (METU) and Marmara University (Faculty of Economics), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Philipps-Universität Marburg has exchange agreements with Middle East Technical University (METU) and Marmara University (Faculty of Economics), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
@@ -334,7 +334,7 @@ Dear International Office team,
 
 I am a student at Özyeğin University in İstanbul and part of the team building **Budventure**, a free budgeting app for Erasmus and exchange students coming to Türkiye.
 
-Leuphana Universität Lüneburg has exchange agreements with Middle East Technical University (METU) and Marmara University (Faculty of Economics), so some of your students spend a semester in İstanbul and Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
+Leuphana Universität Lüneburg has exchange agreements with Middle East Technical University (METU) and Marmara University (Faculty of Economics), so some of your students spend a semester in İstanbul or Ankara. Many arrive with a euro grant while rent, food and transport are paid in lira, and prices change every month. Costs like the residence permit card, health insurance and registering a phone from abroad (IMEI) are often a surprise.
 
 Budventure helps them plan before they leave: they pick their host city, housing and length of stay and see monthly costs in lira and euros, the arrival costs, and a safe amount to spend each day. It is free, needs no account, and keeps all data on the student's phone.
 
