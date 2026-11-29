@@ -28,6 +28,9 @@
 - [x] [CLAUDE-S] Partner tablosu: ODTÜ 2024 listesi eklendi (175 kurum; C grubu yeniden sıralandı). Anadolu, Akdeniz, Ege, Boğaziçi, İTÜ için durum `outreach/partner-overlap.md` sonunda.
 - [ ] [SEN] Anadolu'nun Erasmus anlaşma listesi filtre formu gönderilerek açılıyor (app.uib.anadolu.edu.tr). İzin verirsen Claude tarayıcıda fakülte fakülte okuyabilir, ya da listeyi Anadolu UİB'den XLSX olarak isteyebilirsin. Akdeniz KA131 raporu için de aynısı.
 
+- [x] [CLAUDE-M] Gelen öğrenci anketi (EN, 12 soru, Google Forms'a kopyalanabilir) ve analiz şablonu: `outreach/anket.md`.
+- [ ] [SEN] Anketi Google Forms'a kopyala ve ESN, Özyeğin International Office ve Erasmus gruplarında paylaş (hedef: en az 40 yanıt).
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
