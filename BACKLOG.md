@@ -25,7 +25,8 @@
 
 - [ ] [SEN] `materyal/Budventure-Turkiye.pptx` dosyasını PowerPoint'te aç, taşan metin var mı bak; ekip isimlerini ve Türkiye'ye gelen Erasmus sayısını teyit et.
 
-- [ ] [CLAUDE-S] Partner tablosuna Boğaziçi, ODTÜ, İTÜ, Ege, Anadolu, Akdeniz listelerini ekle; Özyeğin'in "teyit et" kayıtlarını kontrol et. **Kaldığı yer:** ODTÜ listesi yalnızca XLSX'te (link `outreach/partner-overlap.md` içinde), Boğaziçi sayfası yönlendiriyor, diğer dördünün sayfası bulunamadı. Sıradaki adım ODTÜ XLSX'ini indirip filtrelemek.
+- [x] [CLAUDE-S] Partner tablosu: ODTÜ 2024 listesi eklendi (175 kurum; C grubu yeniden sıralandı). Anadolu, Akdeniz, Ege, Boğaziçi, İTÜ için durum `outreach/partner-overlap.md` sonunda.
+- [ ] [SEN] Anadolu'nun Erasmus anlaşma listesi filtre formu gönderilerek açılıyor (app.uib.anadolu.edu.tr). İzin verirsen Claude tarayıcıda fakülte fakülte okuyabilir, ya da listeyi Anadolu UİB'den XLSX olarak isteyebilirsin. Akdeniz KA131 raporu için de aynısı.
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).

@@ -46,3 +46,10 @@ Yalnızca Almanya, Polonya, Hollanda, Fransa, İspanya, İtalya ve Belçika tara
 | ODTÜ (çözüldü) | Partner sayfası (http://ico.metu.edu.tr/metu-partners) ve Erasmus alt sayfası (http://ico.metu.edu.tr/erasmus-eu-agreements-0) isim vermiyor; liste yalnızca XLSX dosyalarında. En güncel olanı: "Erasmus Agreements List for Student Exchange", 24.10.2024 (`/system/files/student_mobility_agreement_ilan_asof23.10.2024_0.xlsx`). | XLSX'i indirip ülke sütununa göre filtrelemek (dosya indirmesi gerektiği için bu turda yapılmadı). |
 | Boğaziçi | `intl.bogazici.edu.tr/erasmus-partners` ana siteye yönlendiriyor. | Doğru partner sayfasını uluslararası ofisin sitesinden bulmak. |
 | İTÜ, Ege, Anadolu, Akdeniz | Aramada kendi partner listeleri çıkmadı; yalnızca karşı tarafın (yabancı üniversitelerin) listelerinde adları geçiyor. | Her birinin Erasmus ofisi sayfasında "partner/anlaşmalar" bölümünü elle bulmak ya da Erasmus Without Papers panosuna bakmak. |
+
+## Üçüncü tur notları (Kasım 2026)
+- **ODTÜ:** Tamamlandı (yukarıda).
+- **Anadolu:** Liste Erasmus başvuru sisteminde: https://app.uib.anadolu.edu.tr/en/euc-agreements/list. Varsayılan görünüm yalnızca 20 kayıt gösteriyor, tam liste fakülte/yıl filtresi seçilip form gönderilerek açılıyor. Bir tarayıcıda "2026-2027" ve fakülte seçilerek okunabilir. Görünen 20 kayıt arasında tablodaki kurumlardan yalnızca Göttingen var.
+- **Akdeniz:** Sayfa (https://uio.akdeniz.edu.tr/en/erasmus_bilateral_agreements-4130) yalnızca bir KA131 raporuna link veriyor (`app.erasmus.akdeniz.edu.tr/tr/euc-iias/quota-distribution-report-v2`); rapor tarayıcı dışından 404 dönüyor.
+- **Ege:** Bulunan "Anlaşmalı Üniversiteler ve Kuruluşlar" sayfası Erasmus listesi değil, genel ikili anlaşmalar. 2024-25 Erasmus anlaşma listesi sayfası içerik göstermiyor. Diş Hekimliği Fakültesi sayfasında fakülte düzeyinde bir partner tablosu var (dent.ege.edu.tr/tr-23601/.html).
+- **Boğaziçi ve İTÜ:** Güncel partner listesi bulunamadı.
