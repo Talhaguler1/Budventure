@@ -33,6 +33,8 @@
 
 - [x] [CLAUDE-M] Rehber sayfaları: /projeler/budventure/guides/imei, /residence-permit, /banking, /transport (EN, kaynaklı, sitemap'te; site reposu 9b0d2bb). Canlı için Lovable Publish.
 
+- [x] [CLAUDE-S] Partners sayfası taslağı (TR + EN): /projeler/budventure/partners (site reposu 249c12d). Sponsor alanları "planlanan" olarak işaretli; fiyat ve kullanıcı iddiası yok.
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
