@@ -48,6 +48,9 @@
 - [ ] [SEN] Site şablonu (src/routes/__root.tsx) /projeler/budventure altındaki İngilizce sayfalara da <html lang="tr"> veriyor. İçerik main lang="en" ile işaretli, ama doğru çözüm şablonda: /projeler/budventure için lang="en" (partners sayfası iki dilli). Budventure dışı bir dosya olduğu için dokunulmadı; site oturumuna iletilmeli.
 - [ ] [SEN] sponsor/teklif.html tarayıcıda görsel olarak kontrol edilmedi; açıp yazdır önizlemesine bak.
 
+- [x] [CLAUDE-M] Pazar büyüklüğü: PAZAR.md (Avrupa Komisyonu verisiyle Türkiye'ye gelen Erasmus+ öğrencileri 2018–2024; YÖK uluslararası öğrenci ve şehir dağılımı; senaryolu SAM). Sponsor dosyası ve sunumun 8. slaytı güncellendi.
+- [ ] [SEN] Türkiye Ulusal Ajansı'ndan Türkiye'ye gelen Erasmus+ öğrencilerinin yükseköğretim payını ve şehir/ülke kırılımını iste (PAZAR.md, açık sorular).
+
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.

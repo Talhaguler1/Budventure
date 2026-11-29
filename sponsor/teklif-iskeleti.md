@@ -18,7 +18,7 @@ Budventure, Türkiye'ye gelen Erasmus ve değişim öğrencilerinin euro hibesin
 ## 3. Kitle: kim bu öğrenciler?
 - Avrupa'dan bir ya da iki dönemliğine gelen, 19–25 yaş arası öğrenciler.
 - Türkiye'de banka hesabı, telefon hattı, ev ve ulaşım kartı ihtiyacı **ilk 2–4 haftada** doğuyor.
-- Pazar büyüklüğü: Türkiye'ye gelen Erasmus öğrenci sayısı **[VERİ: Ulusal Ajans / Avrupa Komisyonu kaynağıyla]**.
+- Pazar büyüklüğü: 2024'te Erasmus+ ile Türkiye'ye 23.831 öğrenci geldi (Avrupa Komisyonu; tüm alanlar, yükseköğretim payı ayrıca istenecek). Ayrıntı: `PAZAR.md`.
 - Şehirler: İstanbul, Ankara, İzmir, Eskişehir, Antalya.
 - Budventure kullanıcıları: **[VERİ: aktif kullanıcı, şehir dağılımı, 4 haftalık tutunma]**. İlk anlamlı paket eşiği: dönem başına 1.000 aktif öğrenci.
 
