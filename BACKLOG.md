@@ -54,7 +54,8 @@
 - [x] [CLAUDE-M] Rakip ve muadil uygulamalar: RAKIPLER.md (seyahat bütçe, genel bütçe ve banka, Türkiye rehber kaynakları; fiyat, Türkiye desteği, konumlandırma).
 
 - [x] [CLAUDE-S] Sponsor adayları: sponsor/adaylar.csv (7 banka, 3 GSM, 4 yurt platformu, 4 yurt markası/yurt, dil okulu ve kafe kategorileri, 2 tamamlayıcı para servisi; kamuya açık kaynaklı, kişi adı yok).
-- [ ] [CLAUDE-S] Dil okulları (şehir bazında TÖMER benzeri merkezler) ve İstanbul pilot kampüsü çevresindeki öğrenci indirimli kafeler için aday listesini genişlet.
+- [x] [CLAUDE-S] Dil okulu adayları eklendi (Ankara, Marmara, İMÜ, Anadolu, ESOGÜ TÖMER; İzmir ve Antalya bulunamadı).
+- [ ] [SEN] İstanbul pilot kampüsü (Özyeğin, Çekmeköy) çevresindeki öğrenci indirimli kafe ve restoranları yerinde listele; kamuya açık kaynakta yok.
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
