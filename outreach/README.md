@@ -19,12 +19,12 @@ Tek bir resmi "Türkiye ile anlaşmalı üniversiteler" listesi yok. Üç adıml
 2. **Ülke önceliği:** Kaynaklarımız Türkiye'ye en çok öğrenci gönderen ülkeler olarak Almanya, Polonya, Hollanda ve Fransa'yı gösteriyor (ikincil kaynak, rakamlar doğrulanmadı). Doğrulama için Avrupa Komisyonu'nun Erasmus+ veri panosu ve Türkiye Ulusal Ajansı'nın üniversite bazlı verileri kullanılır.
 3. **Ofis sayfası ve genel adres:** Her aday için "international office / outgoing students" sayfasını ve genel adresini (ör. `outgoing@…`, `erasmus@…`) kurumun kendi sitesinden alırız. Kişi adı yazılmaz.
 
-Bu yöntem bir `[CLAUDE-M]` işi olarak otomatikleştirilebilir (partner listelerinden tablo çıkarmak). `targets.csv` dosyasındaki C grubu şimdilik **doğrulanmamış adaylardır**: büyük Erasmus göndericileri, Türk partnerliği henüz teyit edilmedi.
+Bu yöntem bir `[CLAUDE-M]` işi olarak otomatikleştirilebilir (partner listelerinden tablo çıkarmak). `targets.csv` dosyasındaki C grubu, Özyeğin ve Marmara partner sayfalarında görünen kurumlardan seçildi (bkz. `partner-overlap.md`).
 
 ## Hedef seçimi (ilk 50)
 - **A grubu, 23 kurum:** Budventure'ın 5 şehrindeki (İstanbul, Ankara, İzmir, Eskişehir, Antalya) büyük ev sahibi üniversiteler. Marmara ve İTÜ son yıllarda en çok Erasmus öğrencisi kabul eden üniversiteler arasında haberlere çıktı.
 - **B grubu, 14 kayıt:** ESN Türkiye ulusal yapısı ve bu üniversitelerdeki ESN şubeleri.
-- **C grubu, 13 kurum:** Almanya, Polonya, Hollanda, Fransa, İspanya, İtalya ve Belçika'dan büyük gönderen üniversiteler (Türk partnerliği teyit edilecek).
+- **C grubu, 13 kurum:** Özyeğin ve Marmara (İktisat) partner listelerindeki Avrupa üniversiteleri; iki Türk partneri olanlar önde.
 
 Özyeğin, Talha'nın kendi üniversitesi olduğu için ilk pilot ve referans noktası.
 

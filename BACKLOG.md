@@ -31,6 +31,6 @@
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
 - [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
 - [x] [CLAUDE-M] Şehir maliyet rehberi, önce İstanbul: qualifilab.com/projeler/budventure/cities/istanbul (site reposu commit d3cd5b4), sitemap'e eklendi. Canlı için Lovable Publish gerekiyor.
-- [ ] [CLAUDE-M] Diğer şehir rehberleri: Ankara, İzmir, Eskişehir, Antalya (İstanbul sayfasındaki yapıyla).
+- [x] [CLAUDE-M] Diğer şehir rehberleri: Ankara, İzmir, Eskişehir, Antalya (site reposu commit 097c0cb, ortak CityGuide bileşeni, sitemap'te). Canlı için Lovable Publish gerekiyor.
 - [x] [CLAUDE-S] Sponsor teklif dosyasının iskeleti (TR): `sponsor/teklif-iskeleti.md`.
 - [ ] [SEN] Sponsor paket fiyatları, pilot koşulu (ücretsiz/sembolik), fatura yapısı ve KVKK hukuki teyidi (`sponsor/teklif-iskeleti.md` içindeki [SEN] alanları).
