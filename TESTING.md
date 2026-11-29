@@ -2,7 +2,7 @@
 
 ## Persona
 
-Alex Morgan is a fictional exchange student spending four months in Milan, staying in a shared apartment and choosing Student Lifestyle. Alex has €5,500, wants a local lunch, pays €12 and rates the visit four stars.
+Alex Morgan is a fictional exchange student spending a semester in İstanbul, renting a room in a shared flat and choosing Student Lifestyle. Alex has €5,500 of grant and savings, wants a local lunch, pays ₺350 and rates the visit four stars.
 
 The persona is exercised with deterministic Node scenario tests against the application handlers and budget model. This is a scripted student simulation, not a claim that a separate autonomous agent operated a browser.
 
@@ -21,6 +21,10 @@ The persona is exercised with deterministic Node scenario tests against the appl
 | Seek food with no flexible budget | “Affordable” suggestions could still cost money | Empty state leads to free activities; paid options are clearly labelled |
 | Attach a receipt and return later | Receipt was preview-only | Resized image is saved locally with the experience |
 | Save when storage is full | Possible unsaved or mismatched records | Clear error, transaction rollback, draft retained |
+| Funding in euros, spending in lira | One currency hid exchange-rate and inflation effects | Editable EUR→TRY rate with dated TCMB default; monthly price and currency assumptions applied month by month; each expense keeps its own rate |
+| Arrive in Türkiye | Paperwork costs were missing | Residence permit card, GSS, IMEI, SIM and transit card are reserved before the daily allowance; paying one releases its reserve once |
+| Bring a phone from abroad | No warning about the ~120-day block | Warning with the date 120 days after arrival; IMEI fee reserved automatically for longer stays |
+| Open an older EUR profile | European city and EUR expenses | Migrates to v3: euro value of every expense kept, city moved to İstanbul with a one-time city choice |
 | Enter a future visit | Spending could be invented for future dates | Visits must be within the trip and no later than today |
 
 ## Research and verification boundary

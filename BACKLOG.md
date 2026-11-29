@@ -3,9 +3,14 @@
 ## Şimdi
 - [ ] [SEN] Elindeki ek materyalleri gönder (tasarım, sunum, notlar, kullanıcı geri bildirimi). Repo zaten `projeler/budventure` klasöründe.
 - [ ] [SEN] Sitemap taslağını (ROADMAP.md sonunda) gözden geçir: eklenecek ve çıkarılacak sayfaları söyle.
-- [ ] [CLAUDE-L] MVP'yi Türkiye'ye uyarla: TRY + kur, 5 şehir maliyet tablosu (kaynaklı), IMEI/ikamet/sigorta kalemleri. Testler güncellenecek.
+- [x] [CLAUDE-L] MVP'yi Türkiye'ye uyarla: TRY + kur, 5 şehir maliyet tablosu (kaynaklı), IMEI/ikamet/sigorta kalemleri. Testler güncellenecek.
 - [ ] [CLAUDE-M] Türkiye ile anlaşmalı Avrupa üniversitelerinin uluslararası ofis listesini çıkarma yöntemi ve ESN Türkiye şube listesi. İlk 50 hedef.
 - [ ] [CLAUDE-M] Uluslararası ofis e-posta şablonları (EN): ilk mail, takip, ESN versiyonu.
+
+- [ ] [SEN] Özyeğin International Office'e sor: Erasmus/değişim öğrencileri GSS'ye (aylık ₺1.321,20) kayıt olabiliyor mu, yoksa özel sigorta mı isteniyor? Özel sigortanın tipik fiyatı nedir? Cevaba göre sigorta kalemini güncelleyelim.
+- [ ] [SEN] 2-3 gelen öğrenciye şehir tablosundaki "tahmin" rakamlarını sor (paylaşımlı oda, yemek, telefon paketi, eğlence; özellikle İstanbul ve Eskişehir). Liste: `dist/assets/SOURCES.md`.
+- [ ] [SEN] Değişim öğrencisinin öğrenci İstanbulkart alıp alamadığını ve kart ücretini (₺10 mu ₺140 mı) International Office'ten teyit et.
+- [ ] [SEN] Ocak 2027'de yeni tarifeler çıkınca (IMEI harcı, ikamet kart bedeli, GSS primi) haber ver ya da bir `[CLAUDE-S]` güncelleme işi aç.
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
