@@ -16,6 +16,10 @@ An installable, mobile-first web app (PWA) with **Simit**, Budventure's original
 
 The earlier step-by-step walkthrough (reviews, receipt photos) is still at `dist/classic.html` and shares the same local data.
 
+## Publishing to qualifilab.com
+
+The app is served from the QualiFi site repo at `/projeler/budventure/app/`. Run `node scripts/sync-site.mjs` to copy `dist/` into `qualifi-41598058/public/projeler/budventure/app/` (it also removes stale files; `--check` only reports differences). Then build and test the site repo, commit, push and press Publish in Lovable.
+
 ## Run and test
 
 Serve `dist/` with any static server (service workers need http, not a file opened directly), for example:

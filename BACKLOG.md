@@ -17,7 +17,7 @@
 - [x] [CLAUDE-L] Dinamik demo: telefona kurulabilir web app (PWA) ve maskot Simit (İstanbul sokak kedisi) ile onboarding, günlük bütçe halkası, hızlı ekleme, 🐟 seri, geliş görevleri.
 - [x] Demo linki: qualifilab.com/projeler/budventure/app/ (qualifi-41598058 reposunda public/projeler/budventure/app, commit 7ca242b).
 - [ ] [SEN] Lovable'da Publish et; sonra telefondan qualifilab.com/projeler/budventure/app/index.html adresini aç ve ana ekrana ekle.
-- [ ] [CLAUDE-S] Budventure dist/ değişince site reposundaki kopyayı güncelle (şimdilik elle kopyalanıyor).
+- [x] [CLAUDE-S] Site kopyasını dist/ ile eşitleme: `node scripts/sync-site.mjs` (`--check` yalnızca farkları gösterir). Commit ve push yapmaz.
 - [ ] [SEN] Görüşmelerde Simit'e ve seri (streak) fikrine tepkileri not al: motive ediyor mu, çocukça mı buluyorlar?
 
 - [ ] [SEN] `outreach/targets.csv`: A grubundaki ofislerin genel e-posta adreslerini kurum sayfalarından teyit et ve ilk 10 maili gönder (önce Özyeğin, Marmara, İTÜ, ODTÜ, Ege, Anadolu, Akdeniz). Gönderim kaydını repo dışında tut.
@@ -27,7 +27,7 @@
 
 ## Sonra
 - [ ] [SEN] 5 gelen öğrenciyle görüşme ayarla (Özyeğin International Office).
-- [ ] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA).
+- [x] [CLAUDE-M] MVP'yi qualifilab.com/projeler/budventure/app altında yayınla (PWA): manifest, service worker, çevrimdışı çalışma doğrulandı; site kopyası dist/ ile eşit. Canlıya çıkması için Lovable Publish gerekiyor.
 - [ ] [CLAUDE-M] Şehir maliyet rehberi sayfaları (SEO), önce İstanbul.
 - [x] [CLAUDE-S] Sponsor teklif dosyasının iskeleti (TR): `sponsor/teklif-iskeleti.md`.
 - [ ] [SEN] Sponsor paket fiyatları, pilot koşulu (ücretsiz/sembolik), fatura yapısı ve KVKK hukuki teyidi (`sponsor/teklif-iskeleti.md` içindeki [SEN] alanları).
