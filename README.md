@@ -14,6 +14,12 @@ An installable, mobile-first web app (PWA) with **Simit**, Budventure's original
 - **Me:** streak calendar, spending history, install instructions, "start over" with confirmation.
 - **PWA:** `manifest.webmanifest`, icons and `sw.js` (network first, cached copy offline). On a phone: open the page, then "Add to Home Screen".
 
+**Three journeys, one flow.** The onboarding asks where the student comes from and where they go:
+- **Incoming** (e.g. Spain → İstanbul): euro grant, lira costs, residence permit, GSS and IMEI. Mascot: **Simit** the street cat.
+- **Outgoing** (Türkiye → Berlin or Rome): costs in euros, lira savings converted at the editable rate, national visa, health insurance, Anmeldung or permesso. Mascots: **Bärli** the Berlin bear, **Lupa** the Roman she-wolf.
+- **Between two countries** (e.g. Germany → Rome): euros in and out, EHIC instead of a visa, home SIM by default.
+Each city has its own mascot, currency, quick-add items, tips and arrival checklist (`cities` and `setupItems` in `model.js`, `countryMeta` in `mobile.js`). The home country is never offered as a destination. The classic walkthrough stays Türkiye-only.
+
 The earlier step-by-step walkthrough (reviews, receipt photos) is still at `dist/classic.html` and shares the same local data.
 
 ## Publishing to qualifilab.com

@@ -52,3 +52,29 @@ test('checklist dates count from arrival, costs come from the plan, IMEI only wh
 test('paying an arrival cost or ticking an item marks the step done; unknown ids are dropped',()=>{const s=student({start:B.today()});s.expenses=[{id:'p',title:'Residence permit card',category:'Setup',setupId:'residence',amount:964,date:B.today(),rate:55}];assert.equal(B.arrivalChecklist(s).find(i=>i.id==='residence').done,true);const n=B.normalize({version:3,checklist:{tax:true,bogus:true,bank:'yes'}});assert.deepEqual(Object.keys(n.checklist),['tax'])});
 test('arrival tab shows the checklist with guide links; ticking persists and Simit reacts',()=>{const a=app(student({start:D(2)}));a.run("go('arrival')");const h=a.html();assert.match(h,/Your first 30 days/);assert.match(h,/href="\.\.\/guides\/residence-permit"/);assert.match(h,/href="\.\.\/guides\/imei"/);assert.match(h,/aria-label="Mark as done: Get a tax number"/);a.run("toggleCheck('tax')");assert.equal(JSON.parse(a.storage.value).checklist.tax,true);assert.match(a.html(),/steps? left in your first 30 days/);a.run("toggleCheck('tax')");assert.equal(JSON.parse(a.storage.value).checklist.tax,undefined)});
 test('home shows the next arrival step',()=>{const a=app(student({start:D(2)}));assert.match(a.html(),/Next: Register at your host university · \d+ days? late|Next: Register at your host university · (Due today|In \d+ days?)/)});
+
+// ---------- Going abroad and between two countries ----------
+test('a Turkish student going to Berlin: euros, visa and insurance, lira savings, Bärli the bear',()=>{
+ const s={...B.defaults(),home:'Türkiye',city:'Berlin',start:'2027-02-01',months:5,budget:5500,savingsTRY:100000};
+ const c=B.calculate(s,'2026-12-13'),ids=c.setup.map(x=>x.id);
+ assert.equal(c.cur,'EUR');assert.ok(ids.includes('visa_de')&&ids.includes('insurance_de'));assert.ok(!ids.includes('imei')&&!ids.includes('ehic_de'));
+ assert.ok(Math.abs(c.funding-(5500+100000/s.rate))<1e-9);assert.equal(c.imeiDeadline,null);
+ assert.equal(c.setup.find(x=>x.id==='deposit_de').cost>600,true,'deposit is one month of rent');
+ const a=app({...s,name:'Ece',created:true});
+ assert.match(a.html(),/mascot-bear/);assert.match(a.html(),/<span lang="de">/);assert.match(a.html(),/Bärli/);assert.doesNotMatch(a.html(),/₺[0-9]/,'no lira amounts in a euro city home screen');
+ a.run("go('arrival')");assert.match(a.html(),/National visa \(D\) for study/);assert.match(a.html(),/Anmeldung/);assert.doesNotMatch(a.html(),/IMEI/);
+ a.run("go('plan')");assert.match(a.html(),/no exchange-rate risk/);assert.match(a.html(),/Exchange rate for your lira savings/)});
+test('an EU student going to Rome: EHIC instead of visa, home SIM by default, Lupa the wolf',()=>{
+ const s={...B.defaults(),home:'Spain',city:'Rome',start:'2027-02-01',months:5,budget:5000};
+ const c=B.calculate(s,'2026-12-13'),by=k=>c.setup.find(x=>x.id===k);
+ assert.ok(by('ehic_it')&&by('ehic_it').cost===0);assert.equal(by('visa_it'),undefined);assert.equal(by('permesso'),undefined);assert.equal(by('sim_it').included,false);
+ assert.ok(B.arrivalChecklist(s,'2026-12-13').some(i=>i.id==='it_codice'));
+ const a=app({...s,name:'Lucía',created:true});assert.match(a.html(),/mascot-wolf/);assert.match(a.html(),/Lupa’s picks|Lupa/);assert.match(a.html(),/<span lang="it">/)});
+test('onboarding asks where you are from; your home country is not offered as a destination',()=>{
+ const a=app();a.run("state.name='Ece';ui.ob=2;render()");assert.match(a.html(),/Where are you from/);a.run("pickHome('Türkiye')");
+ assert.equal(a.run('state.city'),'Berlin');assert.doesNotMatch(a.html(),/pickCity\('Istanbul'\)/);a.run("pickCity('Ankara')");assert.equal(a.run('state.city'),'Berlin');
+ a.run("pickCity('Rome')");assert.match(a.html(),/Lupa/);a.run('ui.ob=7;render()');assert.match(a.html(),/Savings in lira/);a.run('setSavings(60000,true)');assert.equal(a.run('state.savingsTRY'),60000);
+ a.run('ui.ob=8;render()');assert.match(a.html(),/SAFE DAILY ALLOWANCE/);assert.match(a.html(),/€/);
+ const b=app();b.run("state.name='Lena';ui.ob=2;render();pickHome('Germany');pickCity('Rome');ui.ob=7;render()");assert.match(b.html(),/EU roaming/)});
+test('quick add in a euro city logs euros at rate 1',()=>{const a=app({...B.defaults(),home:'Türkiye',city:'Berlin',name:'Ece',created:true,start:B.today(),months:5});a.run('openAdd(0)');a.run("addExpense({preventDefault(){},target:{elements:{amount:{value:'3'},date:{value:Budget.today()},title:{value:'Kaffee'}}}})");const e=JSON.parse(a.storage.value).expenses[0];assert.equal(e.rate,1);assert.equal(e.amount,3);assert.match(a.html(),/€3/)});
+test('every mascot has an SVG for every mood',()=>{for(const k of ['cat','bear','wolf'])for(const m of ['happy','curious','party','worried','sleepy']){const s=Simit.svg(m,60,null,k);assert.match(s,new RegExp('mascot-'+k));assert.match(s,new RegExp('aria-label="'+Simit.KINDS[k].name))}});

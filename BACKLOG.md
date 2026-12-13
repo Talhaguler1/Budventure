@@ -35,6 +35,9 @@
 
 - [x] [CLAUDE-S] Partners sayfası taslağı (TR + EN): /projeler/budventure/partners (site reposu 249c12d). Sponsor alanları "planlanan" olarak işaretli; fiyat ve kullanıcı iddiası yok.
 
+- [x] [CLAUDE-L] Demo üç yolculuğu kapsıyor: Türkiye'ye gelen (İstanbul, Simit), Türkiye'den giden (Berlin, Bärli ayı) ve iki ülke arası (Roma, Lupa kurt). "Nereden geliyorsun?" adımı, şehir başına maskot, para birimi, vize/EHIC/izin görevleri, TL birikim dönüşümü; 55 test. Pitch görselleri materyal/how-it-works/ altında (yerel).
+- [ ] [SEN] Berlin ve Roma maliyetlerini bir öğrenciyle kontrol et; İtalya vize/permesso tutarları tahmin.
+- [ ] [SEN] Site kopyasını eşitle (scripts/sync-site.mjs) ve Lovable'da Publish: yeni maskotlar ve şehirler sitedeki demoya da gelsin.
 - [x] [CLAUDE-M] Demo onboarding ve erişilebilirlik: AA kontrastlı birincil butonlar, görünür odak, klavyeyle Simit, Escape ile kapanan ekleme paneli, ekran okuyucu etiketleri (adım, aria-pressed, gizli emoji), tipik tutar düğmeleri, otomatik odak; 46 test; site kopyası eşitlendi.
 
 - [x] [CLAUDE-M] Outreach paketi: outreach/taslaklar/ (C grubu 13 + ESN 9 kişiselleştirilmiş taslak, Instagram DM, takvim ve takip CSV). Hiçbiri gönderilmedi.
